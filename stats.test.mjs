@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { todayJst, dayNum, dateFromNum, totalMinutes, minutesByDate, summarize, lessonsFromHistory, lessonDate, dmmToday, streak, periodMinutes, dwmReview, topArticles, byMonth, heatLevel, monthlyChartSvg, addMonths, calendarMonthHtml, calendarMonthsByYear, countryCounts, countryPieSvg } from './stats.js';
+import { todayJst, dayNum, dateFromNum, totalMinutes, minutesByDate, summarize, lessonsFromHistory, lessonDate, dmmToday, streak, periodMinutes, dwmReview, topArticles, byMonth, heatLevel, monthlyChartSvg, addMonths, calendarMonthHtml, calendarMonthsByYear, countryCounts, countryPieSvg, dedupeRecords } from './stats.js';
 
 const L = (date, duration_min = 25) => ({ date, material_title: 't', material_title_ja: null, duration_min });
 
@@ -235,4 +235,16 @@ test('countryPieSvg: empty, one country, slices with other', () => {
   assert.equal(many.match(/<path/g).length, 3);
   assert.match(many, /A60,60 0 1 1/); // 60% slice uses the large arc
   assert.match(many, /&lt;B&gt;/);
+});
+
+test('dedupeRecords keeps the first of each source + timestamp', () => {
+  const rs = [
+    { source: 'dmm', timestamp: '2026-11-01T20:00:00', material_title: 'A' },
+    { source: 'dmm', timestamp: '2026-11-01T20:00:00', material_title: 'B' },
+    { source: 'nativecamp', timestamp: '2026-11-01T20:00:00' },
+    { source: 'dmm', timestamp: '2026-11-02T20:00:00' },
+  ];
+  const out = dedupeRecords(rs);
+  assert.equal(out.length, 3);
+  assert.equal(out[0].material_title, 'A');
 });

@@ -31,8 +31,14 @@ fi
 mkdir -p data
 node --input-type=module -e '
 import { readFileSync, writeFileSync } from "fs";
-import { lessonsFromHistory, summarize, dmmToday, dwmReview, topArticles, countryCounts, todayJst } from "./stats.js";
+import { lessonsFromHistory, summarize, dmmToday, dwmReview, topArticles, countryCounts, todayJst, dedupeRecords } from "./stats.js";
 const payload = JSON.parse(readFileSync(process.argv[1], "utf8"));
+if (Array.isArray(payload.records)) {
+  const n = payload.records.length;
+  payload.records = dedupeRecords(payload.records);
+  const d = n - payload.records.length;
+  if (d) console.error(`Dropped ${d} duplicate lessons / 重複レッスンを ${d} 件除外`);
+}
 const asOf = dmmToday(new Date(payload.exported_at));
 writeFileSync("data/summary.json", JSON.stringify(summarize(lessonsFromHistory(payload), asOf), null, 1) + "\n");
 const today = todayJst();
