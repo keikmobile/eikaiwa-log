@@ -1,9 +1,9 @@
 {
  "as_of": "2026-11-29",
- "total_min": 148235,
- "count": 5993,
+ "total_min": 148287,
+ "count": 5995,
  "minutes_by_date": {
-  "2026-11-29": 76,
+  "2026-11-29": 128,
   "2026-11-28": 95,
   "2026-11-27": 153,
   "2026-11-26": 128,
@@ -2483,8 +2483,8 @@
  "by_month": {
   "2026-11": {
    "dmm": 61,
-   "nc": 63,
-   "min": 3157
+   "nc": 65,
+   "min": 3209
   },
   "2026-10": {
    "dmm": 63,
@@ -3010,6 +3010,16 @@
   },
   {
    "date": "2026-11-29",
+   "material_title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-11-29",
+   "material_title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-11-29",
    "material_title": "1 in 3 Americans Fake Skills to Get Ahead at Work",
    "duration_min": 25
   },
@@ -3092,16 +3102,6 @@
    "date": "2026-11-26",
    "material_title": "More Time in Light Could Reduce Dementia Risk",
    "duration_min": 25
-  },
-  {
-   "date": "2026-11-25",
-   "material_title": "Fall’s Secret Reading Habits: What Book Lovers Won’t Admit",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-11-25",
-   "material_title": "Fall’s Secret Reading Habits: What Book Lovers Won’t Admit",
-   "duration_min": 26
   }
  ]
 }

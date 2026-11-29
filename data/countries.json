@@ -1,7 +1,7 @@
 {
  "year": "2026",
  "all": {
-  "total": 5993,
+  "total": 5995,
   "countries": 112,
   "top": [
    {
@@ -22,11 +22,11 @@
    },
    {
     "name": "Pakistan",
-    "count": 89
+    "count": 90
    },
    {
     "name": "India",
-    "count": 64
+    "count": 65
    },
    {
     "name": "Jamaica",
@@ -48,7 +48,7 @@
   "other": 809
  },
  "this_year": {
-  "total": 1156,
+  "total": 1158,
   "countries": 74,
   "top": [
    {
@@ -61,7 +61,7 @@
    },
    {
     "name": "Pakistan",
-    "count": 29
+    "count": 30
    },
    {
     "name": "Indonesia",
@@ -76,12 +76,12 @@
     "count": 21
    },
    {
-    "name": "Turkey",
+    "name": "India",
     "count": 17
    },
    {
-    "name": "India",
-    "count": 16
+    "name": "Turkey",
+    "count": 17
    },
    {
     "name": "Venezuela",
