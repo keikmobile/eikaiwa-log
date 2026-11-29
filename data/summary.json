@@ -1,9 +1,10 @@
 {
- "as_of": "2026-11-28",
- "total_min": 148135,
- "count": 5989,
+ "as_of": "2026-11-29",
+ "total_min": 148209,
+ "count": 5992,
  "minutes_by_date": {
-  "2026-11-28": 45,
+  "2026-11-29": 50,
+  "2026-11-28": 95,
   "2026-11-27": 153,
   "2026-11-26": 128,
   "2026-11-25": 102,
@@ -59,7 +60,7 @@
   "2026-10-06": 128,
   "2026-10-05": 76,
   "2026-10-04": 93,
-  "2026-10-03": 107,
+  "2026-10-03": 81,
   "2026-10-02": 102,
   "2026-10-01": 76,
   "2026-09-30": 76,
@@ -2481,14 +2482,14 @@
  },
  "by_month": {
   "2026-11": {
-   "dmm": 57,
+   "dmm": 61,
    "nc": 62,
-   "min": 3031
+   "min": 3131
   },
   "2026-10": {
    "dmm": 63,
-   "nc": 58,
-   "min": 3002
+   "nc": 57,
+   "min": 2976
   },
   "2026-09": {
    "dmm": 60,
@@ -3003,6 +3004,26 @@
  },
  "recent": [
   {
+   "date": "2026-11-29",
+   "material_title": "1 in 3 Americans Fake Skills to Get Ahead at Work",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-11-29",
+   "material_title": "Japan Comes Last in Global Workplace Happiness",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-11-28",
+   "material_title": "Japan Comes Last in Global Workplace Happiness",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-11-28",
+   "material_title": "Japan's English Proficiency Improves in Global Ranking",
+   "duration_min": 25
+  },
+  {
    "date": "2026-11-28",
    "material_title": "Japan's English Proficiency Improves in Global Ranking",
    "duration_min": 25
@@ -3080,26 +3101,6 @@
   {
    "date": "2026-11-25",
    "material_title": "Study Finds Greatest Predictors of Good Reading Skills",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-11-25",
-   "material_title": "Cranberry Juice May Fight Tooth Decay — Study",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-11-24",
-   "material_title": "Fall’s Secret Reading Habits: What Book Lovers Won’t Admit",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-11-24",
-   "material_title": "Study Finds Greatest Predictors of Good Reading Skills",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-11-24",
-   "material_title": "Sit-Stand Desks Improve Productivity, Study Finds",
    "duration_min": 25
   }
  ]
