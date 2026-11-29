@@ -237,14 +237,19 @@ test('countryPieSvg: empty, one country, slices with other', () => {
   assert.match(many, /&lt;B&gt;/);
 });
 
-test('dedupeRecords keeps the first of each source + timestamp', () => {
-  const rs = [
-    { source: 'dmm', timestamp: '2026-11-01T20:00:00', material_title: 'A' },
-    { source: 'dmm', timestamp: '2026-11-01T20:00:00', material_title: 'B' },
-    { source: 'nativecamp', timestamp: '2026-11-01T20:00:00' },
-    { source: 'dmm', timestamp: '2026-11-02T20:00:00' },
-  ];
-  const out = dedupeRecords(rs);
-  assert.equal(out.length, 3);
-  assert.equal(out[0].material_title, 'A');
+test('dedupeRecords keeps the first of each source + day + teacher + material', () => {
+  const R = (timestamp, o = {}) => ({ source: 'dmm', timestamp, teacher_en: 'T', material_title: 'A', ...o });
+  const out = dedupeRecords([
+    R('2026-11-01T20:00:00', { duration_min: 25 }),
+    R('2026-11-01T20:00:07'),                          // seconds drift → dropped
+    R('2026-11-02T01:00:00'),                          // before 01:30 = same DMM day → dropped
+    R('2026-11-01T20:00:00', { source: 'nativecamp' }),
+    R('2026-11-01T21:00:00', { teacher_en: 'U' }),
+    R('2026-11-01T21:00:00', { material_title: 'B' }),
+    R('2026-11-03T20:00:00'),
+    R('2026-11-04T20:00:00', { teacher_en: undefined }),
+    R('2026-11-04T21:00:00', { teacher_en: undefined }), // no teacher → kept
+  ]);
+  assert.equal(out.length, 7);
+  assert.equal(out[0].duration_min, 25);
 });

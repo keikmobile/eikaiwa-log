@@ -58,10 +58,15 @@ export function lessonsFromHistory(payload) {
   }));
 }
 
-// The same lesson can appear twice in an export; keep the first of each source + timestamp.
+// Old exports can hold one lesson twice with timestamps a few seconds apart.
+// Keep the first of each source + lesson day + teacher + material. Records missing teacher or material are always kept.
 export function dedupeRecords(records) {
   const seen = new Set();
-  return records.filter(r => { const k = `${r.source}|${r.timestamp}`; return !seen.has(k) && seen.add(k); });
+  return records.filter(r => {
+    if (!r.teacher_en || !r.material_title) return true;
+    const k = JSON.stringify([r.source, lessonDate(r), r.teacher_en, r.material_title]);
+    return !seen.has(k) && seen.add(k);
+  });
 }
 
 // Lessons and minutes per month, split by school. Keys are "YYYY-MM".
