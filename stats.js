@@ -58,6 +58,12 @@ export function lessonsFromHistory(payload) {
   }));
 }
 
+// The same lesson can appear twice in an export; keep the first of each source + timestamp.
+export function dedupeRecords(records) {
+  const seen = new Set();
+  return records.filter(r => { const k = `${r.source}|${r.timestamp}`; return !seen.has(k) && seen.add(k); });
+}
+
 // Lessons and minutes per month, split by school. Keys are "YYYY-MM".
 export function byMonth(lessons) {
   const out = {};
