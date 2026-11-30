@@ -224,13 +224,14 @@ export function calendarMonthHtml(ym, mins, today) {
   const todayD = isCur ? Number(today.slice(8, 10)) : -1;
   const daysInMonth = new Date(Date.UTC(yr, mo, 0)).getUTCDate();
   const firstDow = new Date(Date.UTC(yr, mo - 1, 1)).getUTCDay();
-  let total = 0;
+  let total = 0, days = 0; // days: elapsed days, plus today once it has a lesson
   const dayCells = Array.from({ length: daysInMonth }, (_, i) => {
     const d = i + 1;
     const m = mins[`${ym}-${String(d).padStart(2, '0')}`] || 0;
     total += m;
     const isToday = d === todayD;
     const isPast = isCur ? d < todayD : today > ym; // future months: no "—"
+    if (isPast || m > 0) days++;
     const bg = isToday ? 'background:#fff5f5;outline:1px solid #f0a0a0;' : '';
     let inner = `<div style="font-size:9px;color:${isToday ? '#d62b2b' : '#bbb'};">${d}</div>`;
     if (m > 0) inner += `<div style="font-size:9px;color:var(--h${heatLevel(m)});font-weight:600;line-height:1.2;">${fmtMin(m)}</div>`;
@@ -239,7 +240,7 @@ export function calendarMonthHtml(ym, mins, today) {
   }).join('');
   const dowCells = DOW.map((d, i) =>
     `<div style="text-align:center;font-size:9px;color:${i === 0 ? '#e08080' : i === 6 ? '#8090d8' : '#bbb'};padding-bottom:2px;">${d}</div>`).join('');
-  const totalLabel = total ? `<span style="font-weight:400;color:#bbb;margin-left:5px;">${fmtMin(total)}</span>` : '';
+  const totalLabel = total ? `<span style="font-weight:400;color:#bbb;margin-left:5px;">${fmtMin(total)} (${fmtMin(Math.round(total / days))}/日)</span>` : '';
   return `<div style="margin-bottom:16px;">
     <div style="font-size:12px;color:#666;font-weight:600;text-align:center;margin-bottom:6px;">${yr}年${mo}月${totalLabel}</div>
     <div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;margin-bottom:2px;">${dowCells}</div>
