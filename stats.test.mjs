@@ -253,3 +253,16 @@ test('dedupeRecords keeps the first of each source + timestamp', () => {
   assert.equal(out.length, 3);
   assert.equal(out[0].material_title, 'A');
 });
+
+test('dedupeRecords uses lesson_id, so different seconds count once', () => {
+  const rs = [
+    { lesson_id: 'dmm_20260101_0900', source: 'dmm', timestamp: '2026-01-01T09:00:05', material_title: 'A' },
+    { lesson_id: 'dmm_20260101_0900', source: 'dmm', timestamp: '2026-01-01T09:00:42', material_title: 'B' },
+    { lesson_id: 'nativecamp_20260101_0900', source: 'nativecamp', timestamp: '2026-01-01T09:00:05' },
+    { source: 'dmm', timestamp: '2026-01-02T09:00:00' }, // old record, no lesson_id
+    { source: 'dmm', timestamp: '2026-01-02T09:00:00' },
+  ];
+  const out = dedupeRecords(rs);
+  assert.equal(out.length, 3);
+  assert.equal(out[0].material_title, 'A');
+});
