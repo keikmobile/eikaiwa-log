@@ -1,8 +1,9 @@
 {
- "as_of": "2026-11-29",
- "total_min": 148287,
- "count": 5995,
+ "as_of": "2026-11-30",
+ "total_min": 148452,
+ "count": 6002,
  "minutes_by_date": {
+  "2026-11-30": 139,
   "2026-11-29": 128,
   "2026-11-28": 95,
   "2026-11-27": 153,
@@ -60,7 +61,7 @@
   "2026-10-06": 128,
   "2026-10-05": 76,
   "2026-10-04": 93,
-  "2026-10-03": 81,
+  "2026-10-03": 107,
   "2026-10-02": 102,
   "2026-10-01": 76,
   "2026-09-30": 76,
@@ -2482,14 +2483,14 @@
  },
  "by_month": {
   "2026-11": {
-   "dmm": 61,
-   "nc": 65,
-   "min": 3209
+   "dmm": 63,
+   "nc": 69,
+   "min": 3348
   },
   "2026-10": {
    "dmm": 63,
-   "nc": 57,
-   "min": 2976
+   "nc": 58,
+   "min": 3002
   },
   "2026-09": {
    "dmm": 60,
@@ -3004,6 +3005,36 @@
  },
  "recent": [
   {
+   "date": "2026-11-30",
+   "material_title": "Exercise Helps Your Brain Stay Healthy",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-11-30",
+   "material_title": "Exercise Helps Your Brain Stay Healthy",
+   "duration_min": 11
+  },
+  {
+   "date": "2026-11-30",
+   "material_title": "Harvard Study on Mice Explores How the Brain Makes Decisions",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-11-30",
+   "material_title": "Americans Are Stressed and Asking AI for Help",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-11-30",
+   "material_title": "Many UK Workers Doing Side Hustles on Company Time",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-11-30",
+   "material_title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp",
+   "duration_min": 26
+  },
+  {
    "date": "2026-11-29",
    "material_title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp",
    "duration_min": 26
@@ -3071,36 +3102,6 @@
   {
    "date": "2026-11-27",
    "material_title": "Japan Plans to Make It Easier to Become a Teacher",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-11-27",
-   "material_title": "Think You're a Perfectionist? You're Probably Right!",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-11-26",
-   "material_title": "Can We Reclaim the Joy of Reading in a Busy World?",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-11-26",
-   "material_title": "The Brain Benefits of Fasting",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-11-26",
-   "material_title": "Fall’s Secret Reading Habits: What Book Lovers Won’t Admit",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-11-26",
-   "material_title": "Study Finds Greatest Predictors of Good Reading Skills",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-11-26",
-   "material_title": "More Time in Light Could Reduce Dementia Risk",
    "duration_min": 25
   }
  ]
