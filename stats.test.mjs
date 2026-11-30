@@ -202,6 +202,11 @@ test('calendarMonthHtml: shows minutes and month total', () => {
   assert.ok(html.includes('1h30m'));
 });
 
+test('calendarMonthHtml: daily average over elapsed days', () => {
+  assert.ok(calendarMonthHtml('2026-03', { '2026-03-09': 93 }, '2026-10-27').includes('(3m/日)')); // 93 / 31
+  assert.ok(calendarMonthHtml('2026-11', { '2026-11-01': 120 }, '2026-11-02').includes('(2h/日)')); // today has no lesson yet
+});
+
 test('calendarMonthHtml: no "—" after today in the current month', () => {
   const html = calendarMonthHtml('2026-10', {}, '2026-10-02');
   assert.equal(html.split('—').length - 1, 1); // only 10-01
