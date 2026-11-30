@@ -58,10 +58,11 @@ export function lessonsFromHistory(payload) {
   }));
 }
 
-// The same lesson can appear twice in an export; keep the first of each source + timestamp.
+// The same lesson can appear twice in an export; keep the first of each lesson_id
+// (source + JST minute, so seconds don't matter). Old records without lesson_id use source + timestamp.
 export function dedupeRecords(records) {
   const seen = new Set();
-  return records.filter(r => { const k = `${r.source}|${r.timestamp}`; return !seen.has(k) && seen.add(k); });
+  return records.filter(r => { const k = r.lesson_id ?? `${r.source}|${r.timestamp}`; return !seen.has(k) && seen.add(k); });
 }
 
 // Lessons and minutes per month, split by school. Keys are "YYYY-MM".
