@@ -143,6 +143,15 @@ test('monthlyChartSvg: January gets year and yearly total', () => {
   assert.ok(html.includes('fill:var(--dmm)') && html.includes('fill:var(--nc)')); // DMM dark, NC light green
 });
 
+test('monthlyChartSvg: yearly label shows the per-day average', () => {
+  const data = { '2024-01': { dmm: 1, nc: 0, min: 366 * 80 }, '2025-01': { dmm: 1, nc: 0, min: 365 * 60 }, '2026-01': { dmm: 1, nc: 0, min: 300 } };
+  const html = monthlyChartSvg(data, { today: '2026-01-10' });
+  assert.ok(html.includes('(1h20m/日)')); // 2024: full leap year, 366 days
+  assert.ok(html.includes('(1h/日)')); // 2025: full year, 365 days
+  assert.ok(html.includes('(30m/日)')); // 2026: Jan 1 to today = 10 days
+  assert.ok(!monthlyChartSvg({ '2026-01': { dmm: 1, nc: 0, min: 0 } }, { today: '2026-01-10' }).includes('/日')); // no minutes → no average
+});
+
 test('monthlyChartSvg: months without lessons keep their slot, across a year end', () => {
   const html = monthlyChartSvg({ '2025-11': { dmm: 1, nc: 0, min: 25 }, '2026-02': { dmm: 1, nc: 0, min: 25 } });
   assert.equal(html.split('<rect').length - 1, 4 * 2); // Nov, Dec, Jan, Feb × (DMM + NC)
