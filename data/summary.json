@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-01",
- "total_min": 148553,
- "count": 6006,
+ "total_min": 148584,
+ "count": 6008,
  "minutes_by_date": {
-  "2026-12-01": 75,
+  "2026-12-01": 106,
   "2026-11-30": 165,
   "2026-11-29": 128,
   "2026-11-28": 95,
@@ -2485,8 +2485,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 3,
-   "nc": 0,
-   "min": 75
+   "nc": 2,
+   "min": 106
   },
   "2026-11": {
    "dmm": 63,
@@ -3012,6 +3012,16 @@
  "recent": [
   {
    "date": "2026-12-01",
+   "material_title": "Exercise Helps Your Brain Stay Healthy",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-01",
+   "material_title": "Exercise Helps Your Brain Stay Healthy",
+   "duration_min": 5
+  },
+  {
+   "date": "2026-12-01",
    "material_title": "Crows Can Make Decisions Twice as Fast as Humans",
    "duration_min": 25
   },
@@ -3099,16 +3109,6 @@
    "date": "2026-11-28",
    "material_title": "Japan's English Proficiency Improves in Global Ranking",
    "duration_min": 25
-  },
-  {
-   "date": "2026-11-28",
-   "material_title": "バグを修正する",
-   "duration_min": 20
-  },
-  {
-   "date": "2026-11-27",
-   "material_title": "The Brain Benefits of Fasting",
-   "duration_min": 26
   }
  ]
 }
