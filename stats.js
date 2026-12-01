@@ -165,7 +165,8 @@ export function addMonths(ym, n) {
 }
 
 // from / to: 'YYYY-MM' range to show ('' = no limit). zoom: bar width multiplier (1 = fit `width`). minBar: narrowest bar (px). height: chart height; text grows with it.
-export function monthlyChartSvg(byMonth, { from = '', to = '', zoom = 1, width = 720, height = 100, minBar = 10 } = {}) {
+// today: for this year's per-day average.
+export function monthlyChartSvg(byMonth, { from = '', to = '', zoom = 1, width = 720, height = 100, minBar = 10, today = dmmToday() } = {}) {
   const keys = Object.keys(byMonth).sort();
   if (keys.length === 0) return '';
   // Every month from the first to the last, so a month without lessons keeps its slot as a 0 bar.
@@ -194,7 +195,7 @@ export function monthlyChartSvg(byMonth, { from = '', to = '', zoom = 1, width =
   const slotW = (W - pad.l - pad.r) / months.length;
   // Text grows with the height, but a yearly label (~80px at k = 1) must fit in 12 month slots so neighbours never overlap.
   const k = Math.min(1.6, H / 100, (slotW * 12) / 80);
-  Object.assign(pad, { t: 8 * k, b: 22 * k });
+  Object.assign(pad, { t: 8 * k, b: 31 * k });
   const barW = Math.max(1, slotW - 2);
   const plotH = H - pad.t - pad.b;
   const bars = months.map((m, i) => {
@@ -208,8 +209,11 @@ export function monthlyChartSvg(byMonth, { from = '', to = '', zoom = 1, width =
     if (!m.endsWith('-01')) return '';
     const y = m.slice(0, 4);
     const x = (pad.l + i * slotW + slotW / 2).toFixed(1);
-    return `<text x="${x}" y="${H - 11 * k}" text-anchor="middle" fill="#999" font-size="${10 * k}" font-family="sans-serif">${esc(y)}</text>`
-      + `<text x="${x}" y="${H - k}" text-anchor="middle" fill="#bbb" font-size="${8 * k}" font-family="sans-serif">${esc(`${yCount[y]}回 / ${Math.floor(yMin[y] / 60)}h`)}</text>`;
+    // Per-day average: Jan 1 to Dec 31, or to today in this year. Today always counts (monthly data can't tell if today has a lesson yet).
+    const days = Math.max(1, Math.min(dayNum(`${y}-12-31`), dayNum(today)) - dayNum(`${y}-01-01`) + 1);
+    const avg = fmtMin(Math.round(yMin[y] / days));
+    const t = (dy, fill, size, s) => `<text x="${x}" y="${H - dy * k}" text-anchor="middle" fill="${fill}" font-size="${size * k}" font-family="sans-serif">${esc(s)}</text>`;
+    return t(20, '#999', 10, y) + t(10, '#bbb', 8, `${yCount[y]}回 / ${Math.floor(yMin[y] / 60)}h`) + (avg ? t(1, '#bbb', 8, `(${avg}/日)`) : '');
   }).join('');
   const svg = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lessons per month">${bars}${labels}</svg>`;
   // Always a scroll box (charts are ~730px+, wider than a phone); direction:rtl starts it at the right end (newest month).
