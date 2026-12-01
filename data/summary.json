@@ -1,8 +1,9 @@
 {
- "as_of": "2026-11-30",
- "total_min": 148478,
- "count": 6003,
+ "as_of": "2026-12-01",
+ "total_min": 148553,
+ "count": 6006,
  "minutes_by_date": {
+  "2026-12-01": 75,
   "2026-11-30": 165,
   "2026-11-29": 128,
   "2026-11-28": 95,
@@ -2482,6 +2483,11 @@
   "2016-12-23": 25
  },
  "by_month": {
+  "2026-12": {
+   "dmm": 3,
+   "nc": 0,
+   "min": 75
+  },
   "2026-11": {
    "dmm": 63,
    "nc": 70,
@@ -3005,6 +3011,21 @@
  },
  "recent": [
   {
+   "date": "2026-12-01",
+   "material_title": "Crows Can Make Decisions Twice as Fast as Humans",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-01",
+   "material_title": "Too Much Sleep Linked with Risk of Early Death",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-01",
+   "material_title": "Social Media Is Making Parenting Harder — Survey",
+   "duration_min": 25
+  },
+  {
    "date": "2026-11-30",
    "material_title": "Exercise Helps Your Brain Stay Healthy",
    "duration_min": 26
@@ -3088,21 +3109,6 @@
    "date": "2026-11-27",
    "material_title": "The Brain Benefits of Fasting",
    "duration_min": 26
-  },
-  {
-   "date": "2026-11-27",
-   "material_title": "The Brain Benefits of Fasting",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-11-27",
-   "material_title": "The Brain Benefits of Fasting",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-11-27",
-   "material_title": "Americans Are Stressed and Asking AI for Help",
-   "duration_min": 25
   }
  ]
 }
