@@ -10,11 +10,11 @@ Live page / 公開ページ: https://keikmobile.github.io/eikaiwa-log/
 
 `publish.sh` reads the newest `lesson-history-*.json` (the dmm-lesson-tracker auto-export) on your Mac, or the file in `LESSON_HISTORY` if it is set.
 It writes only 4 files under `data/`. The raw file has teacher names, so it is never committed.
-Before committing, it checks that no teacher name from the raw file is in `data/`. If one is found, it puts `data/` back, publishes nothing and exits with code 3.
+Before committing, it checks that no teacher name from the raw file is in `data/` (lesson titles are skipped, since a name like "May" is also a word there). If one is found, it puts `data/` back, publishes nothing and exits with code 3.
 
 `publish.sh` は Mac 上で最新の `lesson-history-*.json`（dmm-lesson-tracker の自動エクスポート）を読む。`LESSON_HISTORY` があれば、そのファイルを読む。
 書き出すのは `data/` の4ファイルだけ。生ファイルは講師名を含むので、コミットしない。
-commit の前に、生ファイルの講師名が `data/` に入っていないか確かめる。見つかったら `data/` を元に戻し、何も公開せず終了コード 3 で止まる。
+commit の前に、生ファイルの講師名が `data/` に入っていないか確かめる（教材の題名は見ない。"May" のような名前は題名の単語でもあるため）。見つかったら `data/` を元に戻し、何も公開せず終了コード 3 で止まる。
 
 - `data/summary.json`: export day (`as_of`), total minutes, lesson count, minutes per day, lessons (DMM / NC) and minutes per month (`by_month`), last 20 lessons with date, title and minutes.
   エクスポート日（`as_of`）・合計分数・レッスン数・日ごとの分数・月別のレッスン数（DMM／NC）と分数（`by_month`）・直近20件の日付・教材名・分数。

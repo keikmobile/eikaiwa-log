@@ -38,8 +38,8 @@ fi
 # The raw file has teacher names, so it never enters the repo.
 # summarize() writes only date, title and minutes. countryCounts() writes only country names, no teacher names.
 # 生ファイルは講師名を含むのでリポジトリに入れない。summarize() は日付・教材名・分数だけ、countryCounts() は国名だけ（講師名なし）を書き出す。
-# After writing, it checks that no teacher name is in data/ (leak check). If one is, it puts data/ back and stops.
-# 書き出したあと、data/ に講師名がないか確かめる（漏れのチェック）。あれば data/ を元に戻して止まる。
+# After writing, it checks that no teacher name is in data/ (leak check; lesson titles are not checked). If one is, it puts data/ back and stops.
+# 書き出したあと、data/ に講師名がないか確かめる（漏れのチェック。教材の題名は見ない）。あれば data/ を元に戻して止まる。
 mkdir -p data
 leak=0
 node --input-type=module -e '
@@ -63,7 +63,7 @@ const all = countryCounts(payload.records, null, Infinity).top.map(c => c.name);
 const ja = all.filter(n => /[^\x00-\x7F]/.test(n));
 if (ja.length) console.error("Countries without an English name (add to stats.js) / 英語名のない国（stats.js に追加）: " + ja.join(", "));
 writeFileSync("data/countries.json", JSON.stringify({ year, all: countryCounts(payload.records), this_year: countryCounts(payload.records, year) }, null, 1) + "\n");
-const out = ["summary", "dwm", "ranking", "countries"].map(f => readFileSync(`data/${f}.json`, "utf8")).join("\n");
+const out = ["summary", "dwm", "ranking", "countries"].map(f => JSON.parse(readFileSync(`data/${f}.json`, "utf8")));
 const leaks = teacherNameLeaks(payload.records, out);
 if (leaks) {
   console.error(`STOP: ${leaks} teacher name(s) found in data/. Nothing is published. / data/ に講師名が ${leaks} 件あります。公開しません。`);

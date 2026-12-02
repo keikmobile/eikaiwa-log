@@ -276,13 +276,16 @@ test('dedupeRecords uses lesson_id, so different seconds count once', () => {
   assert.equal(out[0].material_title, 'A');
 });
 
-test('teacherNameLeaks finds teacher names but not countries or parts of words', () => {
+test('teacherNameLeaks finds teacher names outside titles, not countries, titles or parts of words', () => {
   const recs = [
     { teacher_en: 'Ann', teacher_ja: 'アンナ', teacher_country: 'Serbia', teacher_url: 'https://example.com/t/1' },
+    { teacher_en: 'May' },
     { teacher: 'Bo' },
   ];
-  assert.equal(teacherNameLeaks(recs, '{"name":"Serbia","title":"Annual report by Bo"}'), 0);
-  assert.equal(teacherNameLeaks(recs, '{"title":"Talk with Ann"}'), 1);
-  assert.equal(teacherNameLeaks(recs, '{"title":"アンナと話す"}'), 1);
-  assert.equal(teacherNameLeaks([], 'Ann'), 0);
+  assert.equal(teacherNameLeaks(recs, [{ top: [{ name: 'Serbia', count: 1 }] }, { title: 'Annual report: Norway May Ban', note: 'by Bo' }]), 0);
+  assert.equal(teacherNameLeaks(recs, { recent: [{ material_title: 'Ann and May', material_title_ja: 'アンナ' }] }), 0);
+  assert.equal(teacherNameLeaks(recs, { note: 'Talk with Ann' }), 1);
+  assert.equal(teacherNameLeaks(recs, { top: [{ name: 'アンナ' }] }), 1);
+  assert.equal(teacherNameLeaks(recs, { Ann: 3 }), 1);
+  assert.equal(teacherNameLeaks([], { note: 'Ann' }), 0);
 });

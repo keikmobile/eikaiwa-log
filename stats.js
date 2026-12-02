@@ -272,7 +272,7 @@ const JA = `フィリピン=Philippines,セルビア=Serbia,ボスニア・ヘ�
 ポルトガル=Portugal,オランダ=Netherlands,ベルギー=Belgium,スイス=Switzerland,オーストリア=Austria,スウェーデン=Sweden,ノルウェー=Norway,
 デンマーク=Denmark,フィンランド=Finland,アメリカ=United States,カナダ=Canada,メキシコ=Mexico,ブラジル=Brazil,アルゼンチン=Argentina,
 ペルー=Peru,コロンビア=Colombia,チリ=Chile,ベネズエラ=Venezuela,ジャマイカ=Jamaica,トリニダード・トバゴ=Trinidad and Tobago,
-南アフリカ=South Africa,ジンバブエ=Zimbabwe,ケニア=Kenya,ナイジェリア=Nigeria,ウガンダ=Uganda,タンザニア=Tanzania,ガーナ=Ghana,
+南アフリカ=South Africa,ジンバブエ=Zimbabwe,ケニア=Kenya,セーシェル=Seychelles,ナイジェリア=Nigeria,ウガンダ=Uganda,タンザニア=Tanzania,ガーナ=Ghana,
 カメルーン=Cameroon,ザンビア=Zambia,ボツワナ=Botswana,ナミビア=Namibia,エチオピア=Ethiopia,ルワンダ=Rwanda,エジプト=Egypt,モロッコ=Morocco,
 チュニジア=Tunisia,オーストラリア=Australia,ニュージーランド=New Zealand,日本=Japan,韓国=South Korea,中国=China,台湾=Taiwan,香港=Hong Kong,
 モンゴル=Mongolia,ベトナム=Vietnam,タイ=Thailand,マレーシア=Malaysia,シンガポール=Singapore,インドネシア=Indonesia,インド=India,
@@ -326,9 +326,12 @@ export function countryPieSvg(c) {
 }
 
 // Leak check before publishing. Teacher names are every string field whose key starts with "teacher",
-// except teacher_country. Returns how many of those names appear in text (0 = safe).
-// Names shorter than 3 characters are skipped; ASCII names must match as whole words.
-export function teacherNameLeaks(records, text) {
+// except teacher_country. outputs: the objects written to data/. Titles (keys "title", "material_title",
+// "material_title_ja") are skipped: they are public lesson material names, and a name like "May" is also a word there.
+// Returns how many names appear in the other strings (0 = safe). Names shorter than 3 characters are skipped;
+// ASCII names must match as whole words.
+const TITLE_KEYS = new Set(['title', 'material_title', 'material_title_ja']);
+export function teacherNameLeaks(records, outputs) {
   const names = new Set();
   for (const r of records || []) {
     for (const [k, v] of Object.entries(r || {})) {
@@ -337,6 +340,19 @@ export function teacherNameLeaks(records, text) {
       if (s.length >= 3) names.add(s);
     }
   }
+  const strings = [];
+  const walk = (x) => {
+    if (typeof x === 'string') strings.push(x);
+    else if (Array.isArray(x)) x.forEach(walk);
+    else if (x && typeof x === 'object') {
+      for (const [k, v] of Object.entries(x)) {
+        strings.push(k);
+        if (!TITLE_KEYS.has(k)) walk(v);
+      }
+    }
+  };
+  walk(outputs);
+  const text = strings.join('\n');
   let n = 0;
   for (const s of names) {
     if (/^[\x00-\x7F]+$/.test(s)) {
