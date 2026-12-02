@@ -324,3 +324,25 @@ export function countryPieSvg(c) {
   }).join('');
   return `<svg width="${C * 2}" height="${C * 2}" viewBox="0 0 ${C * 2} ${C * 2}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lessons by teacher country">${paths}</svg>`;
 }
+
+// Leak check before publishing. Teacher names are every string field whose key starts with "teacher",
+// except teacher_country. Returns how many of those names appear in text (0 = safe).
+// Names shorter than 3 characters are skipped; ASCII names must match as whole words.
+export function teacherNameLeaks(records, text) {
+  const names = new Set();
+  for (const r of records || []) {
+    for (const [k, v] of Object.entries(r || {})) {
+      if (!k.startsWith('teacher') || k === 'teacher_country' || typeof v !== 'string') continue;
+      const s = v.trim();
+      if (s.length >= 3) names.add(s);
+    }
+  }
+  let n = 0;
+  for (const s of names) {
+    if (/^[\x00-\x7F]+$/.test(s)) {
+      const esc = s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      if (new RegExp(`(^|[^A-Za-z0-9])${esc}([^A-Za-z0-9]|$)`).test(text)) n++;
+    } else if (text.includes(s)) n++;
+  }
+  return n;
+}

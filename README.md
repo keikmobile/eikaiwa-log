@@ -8,11 +8,13 @@ Live page / 公開ページ: https://keikmobile.github.io/eikaiwa-log/
 
 ## Data / データ
 
-`publish.sh` reads the newest `lesson-history-*.json` (the dmm-lesson-tracker auto-export) on your Mac.
+`publish.sh` reads the newest `lesson-history-*.json` (the dmm-lesson-tracker auto-export) on your Mac, or the file in `LESSON_HISTORY` if it is set.
 It writes only 4 files under `data/`. The raw file has teacher names, so it is never committed.
+Before committing, it checks that no teacher name from the raw file is in `data/`. If one is found, it puts `data/` back, publishes nothing and exits with code 3.
 
-`publish.sh` は Mac 上で最新の `lesson-history-*.json`（dmm-lesson-tracker の自動エクスポート）を読む。
+`publish.sh` は Mac 上で最新の `lesson-history-*.json`（dmm-lesson-tracker の自動エクスポート）を読む。`LESSON_HISTORY` があれば、そのファイルを読む。
 書き出すのは `data/` の4ファイルだけ。生ファイルは講師名を含むので、コミットしない。
+commit の前に、生ファイルの講師名が `data/` に入っていないか確かめる。見つかったら `data/` を元に戻し、何も公開せず終了コード 3 で止まる。
 
 - `data/summary.json`: export day (`as_of`), total minutes, lesson count, minutes per day, lessons (DMM / NC) and minutes per month (`by_month`), last 20 lessons with date, title and minutes.
   エクスポート日（`as_of`）・合計分数・レッスン数・日ごとの分数・月別のレッスン数（DMM／NC）と分数（`by_month`）・直近20件の日付・教材名・分数。
@@ -41,8 +43,17 @@ Lessons without a title are counted and shown as "—". A file in an unknown for
 ./publish.sh
 ```
 
-It writes the 3 JSON files, commits them, and pushes to `main` (the live page updates in 1–2 min). If nothing changed, it does not commit. It stops if you are not on `main`.
-3つの JSON を書き出し、commit して `main` に push する（1〜2分で公開ページに反映）。変更がなければ commit しない。`main` ブランチでなければ止まる。
+It writes the 4 JSON files, commits them, and pushes to `main` (the live page updates in 1–2 min). If nothing changed, it does not commit. It stops if you are not on `main`.
+4つの JSON を書き出し、commit して `main` に push する（1〜2分で公開ページに反映）。変更がなければ commit しない。`main` ブランチでなければ止まる。
+
+It also runs automatically every 3 hours from a scheduler outside this repo, with `LESSON_HISTORY` pointing to the newest synced export. Running it by hand on the Mac still works.
+このリポジトリの外のスケジューラから3時間ごとに自動でも動く（`LESSON_HISTORY` で同期済みの最新のエクスポートを指定）。Mac で手で動かしてもよい。
+
+To use a specific file / ファイルを指定する:
+
+```bash
+LESSON_HISTORY=/path/to/lesson-history-latest.json ./publish.sh
+```
 
 To only write the JSON files without git (works on any branch) / git を使わず JSON だけ書き出す（どのブランチでも可）:
 

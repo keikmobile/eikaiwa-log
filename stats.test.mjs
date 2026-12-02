@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { todayJst, dayNum, dateFromNum, totalMinutes, minutesByDate, summarize, lessonsFromHistory, lessonDate, dmmToday, streak, periodMinutes, dwmReview, topArticles, byMonth, heatLevel, monthlyChartSvg, addMonths, calendarMonthHtml, calendarMonthsByYear, countryCounts, countryPieSvg, dedupeRecords } from './stats.js';
+import { todayJst, dayNum, dateFromNum, totalMinutes, minutesByDate, summarize, lessonsFromHistory, lessonDate, dmmToday, streak, periodMinutes, dwmReview, topArticles, byMonth, heatLevel, monthlyChartSvg, addMonths, calendarMonthHtml, calendarMonthsByYear, countryCounts, countryPieSvg, dedupeRecords, teacherNameLeaks } from './stats.js';
 
 const L = (date, duration_min = 25) => ({ date, material_title: 't', material_title_ja: null, duration_min });
 
@@ -274,4 +274,15 @@ test('dedupeRecords uses lesson_id, so different seconds count once', () => {
   const out = dedupeRecords(rs);
   assert.equal(out.length, 3);
   assert.equal(out[0].material_title, 'A');
+});
+
+test('teacherNameLeaks finds teacher names but not countries or parts of words', () => {
+  const recs = [
+    { teacher_en: 'Ann', teacher_ja: 'アンナ', teacher_country: 'Serbia', teacher_url: 'https://example.com/t/1' },
+    { teacher: 'Bo' },
+  ];
+  assert.equal(teacherNameLeaks(recs, '{"name":"Serbia","title":"Annual report by Bo"}'), 0);
+  assert.equal(teacherNameLeaks(recs, '{"title":"Talk with Ann"}'), 1);
+  assert.equal(teacherNameLeaks(recs, '{"title":"アンナと話す"}'), 1);
+  assert.equal(teacherNameLeaks([], 'Ann'), 0);
 });
