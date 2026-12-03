@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-03",
- "total_min": 148762,
- "count": 6015,
+ "total_min": 148788,
+ "count": 6016,
  "minutes_by_date": {
-  "2026-12-03": 25,
+  "2026-12-03": 51,
   "2026-12-02": 153,
   "2026-12-01": 106,
   "2026-11-30": 165,
@@ -2487,8 +2487,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 6,
-   "nc": 6,
-   "min": 284
+   "nc": 7,
+   "min": 310
   },
   "2026-11": {
    "dmm": 63,
@@ -3014,6 +3014,11 @@
  "recent": [
   {
    "date": "2026-12-03",
+   "material_title": "Exercise Motivation Comes From the Stomach",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-03",
    "material_title": "How Eating Too Much Fat and Sugar Affects Memory",
    "duration_min": 25
   },
@@ -3104,11 +3109,6 @@
   },
   {
    "date": "2026-11-30",
-   "material_title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-11-29",
    "material_title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp",
    "duration_min": 26
   }
