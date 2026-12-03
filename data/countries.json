@@ -1,12 +1,12 @@
 {
  "year": "2026",
  "all": {
-  "total": 6008,
+  "total": 6015,
   "countries": 112,
   "top": [
    {
     "name": "Philippines",
-    "count": 4429
+    "count": 4432
    },
    {
     "name": "Serbia",
@@ -14,11 +14,11 @@
    },
    {
     "name": "Nigeria",
-    "count": 97
+    "count": 98
    },
    {
     "name": "Indonesia",
-    "count": 95
+    "count": 96
    },
    {
     "name": "Pakistan",
@@ -37,27 +37,27 @@
     "count": 45
    },
    {
-    "name": "Venezuela",
+    "name": "South Africa",
     "count": 42
    },
    {
-    "name": "Bosnia and Herzegovina",
-    "count": 41
+    "name": "Venezuela",
+    "count": 42
    }
   ],
-  "other": 817
+  "other": 818
  },
  "this_year": {
-  "total": 1171,
+  "total": 1178,
   "countries": 74,
   "top": [
    {
     "name": "Philippines",
-    "count": 790
+    "count": 793
    },
    {
     "name": "Nigeria",
-    "count": 43
+    "count": 44
    },
    {
     "name": "Pakistan",
@@ -65,14 +65,14 @@
    },
    {
     "name": "Indonesia",
-    "count": 26
-   },
-   {
-    "name": "Serbia",
-    "count": 21
+    "count": 27
    },
    {
     "name": "South Africa",
+    "count": 22
+   },
+   {
+    "name": "Serbia",
     "count": 21
    },
    {
@@ -92,6 +92,6 @@
     "count": 12
    }
   ],
-  "other": 180
+  "other": 181
  }
 }

@@ -1,8 +1,10 @@
 {
- "as_of": "2026-12-02",
- "total_min": 148584,
- "count": 6008,
+ "as_of": "2026-12-03",
+ "total_min": 148762,
+ "count": 6015,
  "minutes_by_date": {
+  "2026-12-03": 25,
+  "2026-12-02": 153,
   "2026-12-01": 106,
   "2026-11-30": 165,
   "2026-11-29": 128,
@@ -2484,9 +2486,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 3,
-   "nc": 2,
-   "min": 106
+   "dmm": 6,
+   "nc": 6,
+   "min": 284
   },
   "2026-11": {
    "dmm": 63,
@@ -3011,6 +3013,41 @@
  },
  "recent": [
   {
+   "date": "2026-12-03",
+   "material_title": "How Eating Too Much Fat and Sugar Affects Memory",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-02",
+   "material_title": "Exercise Motivation Comes From the Stomach",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-02",
+   "material_title": "How Should Families Guide Children Who Use AI?",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-02",
+   "material_title": "Exercise Motivation Comes From the Stomach",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-02",
+   "material_title": "Exercise Motivation Comes From the Stomach",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-02",
+   "material_title": "Regular — Not Intense — Exercise Protects Mental Health",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-02",
+   "material_title": "Post-Party Gossip More Fun than the Party, Americans Say",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-01",
    "material_title": "Exercise Helps Your Brain Stay Healthy",
    "duration_min": 26
@@ -3074,41 +3111,6 @@
    "date": "2026-11-29",
    "material_title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp",
    "duration_min": 26
-  },
-  {
-   "date": "2026-11-29",
-   "material_title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-11-29",
-   "material_title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-11-29",
-   "material_title": "1 in 3 Americans Fake Skills to Get Ahead at Work",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-11-29",
-   "material_title": "Japan Comes Last in Global Workplace Happiness",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-11-28",
-   "material_title": "Japan Comes Last in Global Workplace Happiness",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-11-28",
-   "material_title": "Japan's English Proficiency Improves in Global Ranking",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-11-28",
-   "material_title": "Japan's English Proficiency Improves in Global Ranking",
-   "duration_min": 25
   }
  ]
 }
