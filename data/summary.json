@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-04",
- "total_min": 148813,
- "count": 6017,
+ "total_min": 148889,
+ "count": 6020,
  "minutes_by_date": {
+  "2026-12-04": 76,
   "2026-12-03": 76,
   "2026-12-02": 153,
   "2026-12-01": 106,
@@ -2486,9 +2487,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 7,
-   "nc": 7,
-   "min": 335
+   "dmm": 9,
+   "nc": 8,
+   "min": 411
   },
   "2026-11": {
    "dmm": 63,
@@ -3013,6 +3014,21 @@
  },
  "recent": [
   {
+   "date": "2026-12-04",
+   "material_title": "3016:運動のモチベーションは胃から来る",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-04",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-04",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-03",
    "material_title": "Men Can Multitask — They Just Talk Less Doing It",
    "duration_min": 25
@@ -3096,21 +3112,6 @@
    "date": "2026-11-30",
    "material_title": "Exercise Helps Your Brain Stay Healthy",
    "duration_min": 11
-  },
-  {
-   "date": "2026-11-30",
-   "material_title": "Harvard Study on Mice Explores How the Brain Makes Decisions",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-11-30",
-   "material_title": "Americans Are Stressed and Asking AI for Help",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-11-30",
-   "material_title": "Many UK Workers Doing Side Hustles on Company Time",
-   "duration_min": 25
   }
  ]
 }
