@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-05",
- "total_min": 148991,
- "count": 6024,
+ "as_of": "2026-12-06",
+ "total_min": 149017,
+ "count": 6025,
  "minutes_by_date": {
-  "2026-12-05": 76,
+  "2026-12-05": 102,
   "2026-12-04": 102,
   "2026-12-03": 76,
   "2026-12-02": 153,
@@ -2489,8 +2489,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 11,
-   "nc": 10,
-   "min": 513
+   "nc": 11,
+   "min": 539
   },
   "2026-11": {
    "dmm": 63,
@@ -3016,6 +3016,11 @@
  "recent": [
   {
    "date": "2026-12-05",
+   "material_title": "Reading Fiction Boosts Empathy and Verbal Skills",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-05",
    "material_title": "Sit-Stand Desks Improve Productivity, Study Finds",
    "duration_min": 25
   },
@@ -3107,11 +3112,6 @@
   {
    "date": "2026-12-01",
    "material_title": "Crows Can Make Decisions Twice as Fast as Humans",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-01",
-   "material_title": "Too Much Sleep Linked with Risk of Early Death",
    "duration_min": 25
   }
  ]
