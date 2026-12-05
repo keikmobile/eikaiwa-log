@@ -1,65 +1,71 @@
 {
- "today": "2026-12-05",
+ "today": "2026-12-06",
  "items": [
   {
    "label": "1ヶ月前",
-   "date": "2026-11-05",
+   "date": "2026-11-06",
    "source": "dmm",
    "title": "Study Finds How a High-Calorie Diet May Affect the Brain"
   },
   {
    "label": "1ヶ月前",
-   "date": "2026-11-05",
+   "date": "2026-11-06",
+   "source": "dmm",
+   "title": "70% of Japanese Kids Read Less than an Hour a Week"
+  },
+  {
+   "label": "1ヶ月前",
+   "date": "2026-11-06",
    "source": "nativecamp",
    "title": "How to Protect Yourself from AI Scams"
   },
   {
-   "label": "1ヶ月前",
-   "date": "2026-11-05",
-   "source": "dmm",
-   "title": "Most People Expect AI to Reduce Jobs for Humans"
-  },
-  {
    "label": "1週間前",
-   "date": "2026-11-28",
-   "source": "dmm",
-   "title": "Japan's English Proficiency Improves in Global Ranking"
-  },
-  {
-   "label": "1週間前",
-   "date": "2026-11-28",
-   "source": "dmm",
-   "title": "Japan's English Proficiency Improves in Global Ranking"
-  },
-  {
-   "label": "1週間前",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "source": "dmm",
    "title": "Japan Comes Last in Global Workplace Happiness"
   },
   {
-   "label": "1日前",
-   "date": "2026-12-04",
+   "label": "1週間前",
+   "date": "2026-11-29",
    "source": "dmm",
-   "title": "How Eating Too Much Fat and Sugar Affects Memory"
+   "title": "1 in 3 Americans Fake Skills to Get Ahead at Work"
+  },
+  {
+   "label": "1週間前",
+   "date": "2026-11-29",
+   "source": "nativecamp",
+   "title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp"
+  },
+  {
+   "label": "1週間前",
+   "date": "2026-11-29",
+   "source": "nativecamp",
+   "title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp"
+  },
+  {
+   "label": "1週間前",
+   "date": "2026-11-29",
+   "source": "nativecamp",
+   "title": "How Handwriting Can Supercharge Your Memory and Keep Your Brain Sharp"
   },
   {
    "label": "1日前",
-   "date": "2026-12-04",
-   "source": "dmm",
-   "title": "Commuting by Car May Be Hard on Your Heart — Study"
-  },
-  {
-   "label": "1日前",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "source": "nativecamp",
    "title": "Exercise Motivation Comes From the Stomach"
   },
   {
    "label": "1日前",
-   "date": "2026-12-04",
-   "source": "nativecamp",
-   "title": "Exercise Motivation Comes From the Stomach"
+   "date": "2026-12-05",
+   "source": "dmm",
+   "title": "Social Media Is Making Parenting Harder — Survey"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-05",
+   "source": "dmm",
+   "title": "Sit-Stand Desks Improve Productivity, Study Finds"
   }
  ]
 }
