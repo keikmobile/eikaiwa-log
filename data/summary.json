@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-06",
- "total_min": 149017,
- "count": 6025,
+ "total_min": 149042,
+ "count": 6026,
  "minutes_by_date": {
+  "2026-12-06": 25,
   "2026-12-05": 102,
   "2026-12-04": 102,
   "2026-12-03": 76,
@@ -2488,9 +2489,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 11,
+   "dmm": 12,
    "nc": 11,
-   "min": 539
+   "min": 564
   },
   "2026-11": {
    "dmm": 63,
@@ -3015,6 +3016,11 @@
  },
  "recent": [
   {
+   "date": "2026-12-06",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-05",
    "material_title": "Reading Fiction Boosts Empathy and Verbal Skills",
    "duration_min": 26
@@ -3108,11 +3114,6 @@
    "date": "2026-12-01",
    "material_title": "Exercise Helps Your Brain Stay Healthy",
    "duration_min": 5
-  },
-  {
-   "date": "2026-12-01",
-   "material_title": "Crows Can Make Decisions Twice as Fast as Humans",
-   "duration_min": 25
   }
  ]
 }
