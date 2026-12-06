@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-06",
- "total_min": 149042,
- "count": 6026,
+ "total_min": 149120,
+ "count": 6029,
  "minutes_by_date": {
-  "2026-12-06": 25,
+  "2026-12-06": 103,
   "2026-12-05": 102,
   "2026-12-04": 102,
   "2026-12-03": 76,
@@ -2490,8 +2490,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 12,
-   "nc": 11,
-   "min": 564
+   "nc": 14,
+   "min": 642
   },
   "2026-11": {
    "dmm": 63,
@@ -3017,7 +3017,22 @@
  "recent": [
   {
    "date": "2026-12-06",
-   "material_title": null,
+   "material_title": "17107:本を読まない日本の小学生が増加",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-06",
+   "material_title": "17107:本を読まない日本の小学生が増加",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-06",
+   "material_title": "5095:フィクションを読むと共感力と言語能力が高まる",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-06",
+   "material_title": "Young Japanese Are Bringing Journaling Back",
    "duration_min": 25
   },
   {
@@ -3099,21 +3114,6 @@
    "date": "2026-12-02",
    "material_title": "Regular — Not Intense — Exercise Protects Mental Health",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-02",
-   "material_title": "Post-Party Gossip More Fun than the Party, Americans Say",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-01",
-   "material_title": "Exercise Helps Your Brain Stay Healthy",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-12-01",
-   "material_title": "Exercise Helps Your Brain Stay Healthy",
-   "duration_min": 5
   }
  ]
 }
