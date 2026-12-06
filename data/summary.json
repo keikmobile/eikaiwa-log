@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-06",
- "total_min": 149120,
- "count": 6029,
+ "total_min": 149145,
+ "count": 6030,
  "minutes_by_date": {
-  "2026-12-06": 103,
+  "2026-12-06": 128,
   "2026-12-05": 102,
   "2026-12-04": 102,
   "2026-12-03": 76,
@@ -2489,9 +2489,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 12,
+   "dmm": 13,
    "nc": 14,
-   "min": 642
+   "min": 667
   },
   "2026-11": {
    "dmm": 63,
@@ -3017,17 +3017,22 @@
  "recent": [
   {
    "date": "2026-12-06",
-   "material_title": "17107:本を読まない日本の小学生が増加",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-06",
+   "material_title": "More Japanese Elementary Students Are Not Reading Books",
    "duration_min": 26
   },
   {
    "date": "2026-12-06",
-   "material_title": "17107:本を読まない日本の小学生が増加",
+   "material_title": "More Japanese Elementary Students Are Not Reading Books",
    "duration_min": 26
   },
   {
    "date": "2026-12-06",
-   "material_title": "5095:フィクションを読むと共感力と言語能力が高まる",
+   "material_title": "Reading Fiction Boosts Empathy and Verbal Skills",
    "duration_min": 26
   },
   {
@@ -3109,11 +3114,6 @@
    "date": "2026-12-02",
    "material_title": "Exercise Motivation Comes From the Stomach",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-02",
-   "material_title": "Regular — Not Intense — Exercise Protects Mental Health",
-   "duration_min": 25
   }
  ]
 }
