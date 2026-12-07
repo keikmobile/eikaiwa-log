@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-07",
- "total_min": 149170,
- "count": 6031,
+ "total_min": 149234,
+ "count": 6034,
  "minutes_by_date": {
-  "2026-12-07": 50,
+  "2026-12-07": 114,
   "2026-12-06": 128,
   "2026-12-05": 102,
   "2026-12-04": 102,
@@ -2491,8 +2491,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 15,
-   "nc": 14,
-   "min": 717
+   "nc": 17,
+   "min": 781
   },
   "2026-11": {
    "dmm": 63,
@@ -3018,12 +3018,27 @@
  "recent": [
   {
    "date": "2026-12-07",
-   "material_title": null,
+   "material_title": "8527:リモート求人の減少とアメリカの男女賃金格差の停滞",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-07",
+   "material_title": "Remote Jobs Decline, US Gender Pay Gap Unchanged",
+   "duration_min": 12
+  },
+  {
+   "date": "2026-12-07",
+   "material_title": "More Japanese Elementary Students Are Not Reading Books",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-07",
+   "material_title": "89% of Employers Have Rejected Candidates over AI Fears",
    "duration_min": 25
   },
   {
    "date": "2026-12-07",
-   "material_title": null,
+   "material_title": "Human Teachers Still Better than AI at Helping You Learn",
    "duration_min": 25
   },
   {
@@ -3100,21 +3115,6 @@
    "date": "2026-12-03",
    "material_title": "Exercise Motivation Comes From the Stomach",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-03",
-   "material_title": "How Eating Too Much Fat and Sugar Affects Memory",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-02",
-   "material_title": "Exercise Motivation Comes From the Stomach",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-12-02",
-   "material_title": "How Should Families Guide Children Who Use AI?",
-   "duration_min": 25
   }
  ]
 }
