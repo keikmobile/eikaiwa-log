@@ -1,8 +1,8 @@
 # eikaiwa-log
 
-My public English lesson log. It shows total hours, lesson count, the day streak (with its start date), hours this week / month / year (compared with the same span of the previous period), a heatmap by year with hours per year, lessons per month (DMM / NC), a calendar with minutes per day and, per month, the total and the daily average (for the heatmap and the calendar, only this year is open; older years back to the first lesson are folded), Daily News to review (Day-Week-Month), the top 15 Daily News articles for DMM and NC, and the last 20 lessons.
+My public English lesson log. It shows total hours, lesson count, the day streak (with its start date), milestone cards (the date each 500 hours was reached, the days between them, and a "next" card with hours left and a rough date from the last 30 days' pace; every 100 hours in a folded list), hours this week / month / year (compared with the same span of the previous period), a heatmap by year with hours per year, lessons per month (DMM / NC), a calendar with minutes per day and, per month, the total and the daily average (for the heatmap and the calendar, only this year is open; older years back to the first lesson are folded), Daily News to review (Day-Week-Month), the top 15 Daily News articles for DMM and NC, and the last 20 lessons.
 
-英会話レッスンの公開ログ。合計時間・レッスン数・連続日数（開始日つき）・今週／今月／今年の時間（前の期間の同じ時点と比較）・年ごとのヒートマップと年間時間・月別のレッスン数（DMM／NC、年ごとの合計と1日平均、1年／3年／5年／全期間・いつから〜いつまで（年・月）で期間指定、スライダーで拡大）・日ごとの時間のカレンダー（月ごとに合計と1日平均。ヒートマップとカレンダーは今年だけ表示、最初のレッスンの年までの去年以前は折りたたみ）・復習するデイリーニュース（Day-Week-Month）・DMM／NC 別のよく受けた記事トップ15・直近20件を表示する。
+英会話レッスンの公開ログ。合計時間・レッスン数・連続日数（開始日つき）・節目カード（500時間ごとの達成日と前の節目からの日数、残り時間と直近30日のペースでの予想日を出す「次」カード。100時間ごとは折りたたみ）・今週／今月／今年の時間（前の期間の同じ時点と比較）・年ごとのヒートマップと年間時間・月別のレッスン数（DMM／NC、年ごとの合計と1日平均、1年／3年／5年／全期間・いつから〜いつまで（年・月）で期間指定、スライダーで拡大）・日ごとの時間のカレンダー（月ごとに合計と1日平均。ヒートマップとカレンダーは今年だけ表示、最初のレッスンの年までの去年以前は折りたたみ）・復習するデイリーニュース（Day-Week-Month）・DMM／NC 別のよく受けた記事トップ15・直近20件を表示する。
 
 Live page / 公開ページ: https://keikmobile.github.io/eikaiwa-log/
 
@@ -16,8 +16,8 @@ Before committing, it checks that no teacher name from the raw file is in `data/
 書き出すのは `data/` の4ファイルだけ。生ファイルは講師名を含むので、コミットしない。
 commit の前に、生ファイルの講師名が `data/` に入っていないか確かめる（教材の題名は見ない。"May" のような名前は題名の単語でもあるため）。見つかったら `data/` を元に戻し、何も公開せず終了コード 3 で止まる。
 
-- `data/summary.json`: export day (`as_of`), total minutes, lesson count, minutes per day, lessons (DMM / NC) and minutes per month (`by_month`), last 20 lessons with date, title and minutes.
-  エクスポート日（`as_of`）・合計分数・レッスン数・日ごとの分数・月別のレッスン数（DMM／NC）と分数（`by_month`）・直近20件の日付・教材名・分数。
+- `data/summary.json`: export day (`as_of`), total minutes, lesson count, minutes per day, lessons (DMM / NC) and minutes per month (`by_month`), last 20 lessons with date, title and minutes, and the day each 100 hours was first reached (`milestones.hours`: `n` hours and `date`; minutes are added day by day by lesson date, a lesson without minutes adds 0).
+  エクスポート日（`as_of`）・合計分数・レッスン数・日ごとの分数・月別のレッスン数（DMM／NC）と分数（`by_month`）・直近20件の日付・教材名・分数・100時間ごとに初めて達した日（`milestones.hours`：`n` 時間と `date`。レッスン日ごとに分数を足す。分数のないレッスンは0分）。
 - `data/dwm.json`: Daily News lessons from exactly 1 day, 1 week and 30 days before today (JST), for review. Each item has `label`, `date`, `source` and `title` (the lesson type if there is no title); `items` is empty when nothing matches. It uses the plain JST date (no 25:30 rule). If the file is not from today, the page shows "as of".
   今日（JST）からちょうど1日前・1週間前・30日前のデイリーニュース（復習用）。各項目は `label`・`date`・`source`・`title`（教材名がなければレッスン種別）。該当なしなら `items` は空。日付は JST の日付そのまま（25:30 ルールなし）。今日のファイルでなければページに「as of」を表示する。
 - `data/ranking.json`: the 15 Daily News articles you took most often, for DMM (`dmm`) and NC (`nativecamp`) separately. Each item has `title` and `count`. Lessons without a title are skipped; ties go by title order.
@@ -26,8 +26,8 @@ commit の前に、生ファイルの講師名が `data/` に入っていない�
 - `data/countries.json`: lessons per teacher country, for all time (`all`) and the export year (`this_year`, year in `year`). Each has `total`, the Top 10 (`top`: `name`, `count`) and the rest (`other`). Only country names, no teacher names. Lessons without a country are skipped. Japanese names (DMM) become English (same as NC); `publish.sh` warns about names it cannot convert.
   講師の国ごとのレッスン数。全期間（`all`）とエクスポート年（`this_year`、年は `year`）。それぞれ `total`・Top10（`top`：`name`・`count`）・残り（`other`）。国名のみで講師名は含まない。国のないレッスンは除外。日本語の国名（DMM）は英語（NC と同じ）に変換。変換できない名前は `publish.sh` が警告する。
 
-The page hides the review, ranking and country sections when their file is missing or empty.
-復習・ランキング・国籍のセクションは、ファイルがないか空なら表示しない。
+The page hides the review, ranking and country sections when their file is missing or empty, and the milestone section until `publish.sh` writes `milestones`. The "next" card is made in the page from `minutes_by_date`.
+復習・ランキング・国籍のセクションは、ファイルがないか空なら表示しない。節目のセクションは `publish.sh` が `milestones` を書き出すまで表示しない。「次」カードはページが `minutes_by_date` から計算する。
 
 DMM lessons that start up to 25:30 (01:30) count as the previous day, like DMM does. / DMM と同じく、25:30（翌1:30）開始までのレッスンは前日扱い。
 Lessons without a title are counted and shown as "—". A file in an unknown format is rejected.

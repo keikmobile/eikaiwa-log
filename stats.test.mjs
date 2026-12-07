@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { todayJst, dayNum, dateFromNum, totalMinutes, minutesByDate, summarize, lessonsFromHistory, lessonDate, dmmToday, streak, periodMinutes, dwmReview, topArticles, byMonth, heatLevel, monthlyChartSvg, addMonths, calendarMonthHtml, calendarMonthsByYear, countryCounts, countryPieSvg, dedupeRecords, teacherNameLeaks } from './stats.js';
+import { todayJst, dayNum, dateFromNum, totalMinutes, minutesByDate, summarize, lessonsFromHistory, lessonDate, dmmToday, streak, periodMinutes, dwmReview, topArticles, byMonth, heatLevel, monthlyChartSvg, addMonths, calendarMonthHtml, calendarMonthsByYear, countryCounts, countryPieSvg, dedupeRecords, teacherNameLeaks, milestones, nextMilestone, milestoneCardsHtml } from './stats.js';
 
 const L = (date, duration_min = 25) => ({ date, material_title: 't', material_title_ja: null, duration_min });
 
@@ -288,4 +288,38 @@ test('teacherNameLeaks finds teacher names outside titles, not countries, titles
   assert.equal(teacherNameLeaks(recs, { top: [{ name: 'アンナ' }] }), 1);
   assert.equal(teacherNameLeaks(recs, { Ann: 3 }), 1);
   assert.equal(teacherNameLeaks([], { note: 'Ann' }), 0);
+});
+
+test('milestones: first day the running total reaches each 100h', () => {
+  // 3000 min = 50h per day → 100h on day 2, 200h on day 4; a null day adds 0.
+  const ls = [L('2026-01-03', 3000), L('2026-01-01', 3000), L('2026-01-02', 3000), L('2026-01-02', null), L('2026-01-04', 2999)];
+  assert.deepEqual(milestones(ls).hours, [{ n: 100, date: '2026-01-02' }]);
+  ls.push(L('2026-01-04', 1));
+  assert.deepEqual(milestones(ls).hours, [{ n: 100, date: '2026-01-02' }, { n: 200, date: '2026-01-04' }]);
+  // One big day can pass two steps at once.
+  assert.deepEqual(milestones([L('2026-01-01', 12000)]).hours, [{ n: 100, date: '2026-01-01' }, { n: 200, date: '2026-01-01' }]);
+  assert.deepEqual(milestones([]).hours, []);
+});
+
+test('summarize adds milestones with only numbers and dates', () => {
+  const s = summarize([L('2026-01-01', 6000)], '2026-01-01');
+  assert.deepEqual(s.milestones, { hours: [{ n: 100, date: '2026-01-01' }] });
+});
+
+test('nextMilestone: hours left and a date from the last 30 days pace', () => {
+  const mins = new Map([['2026-12-01', 600], ['2026-12-07', 300], ['2026-11-01', 9999]]); // 11-01 is outside the 30 days
+  const n = nextMilestone(2490 * 60, mins, '2026-12-07');
+  assert.deepEqual(n, { n: 2500, left_min: 600, per_day: 30, date: '2026-12-27' });
+  assert.equal(nextMilestone(2500 * 60, mins, '2026-12-07').n, 3000);
+  assert.equal(nextMilestone(100, new Map(), '2026-12-07').date, null);
+});
+
+test('milestoneCardsHtml: next card first, then 500h cards newest first with days between', () => {
+  const hours = [{ n: 100, date: '2017-09-12' }, { n: 500, date: '2022-03-14' }, { n: 1000, date: '2023-06-18' }];
+  const html = milestoneCardsHtml(hours, { n: 1500, left_min: 17 * 60 - 30, date: '2026-12-14' });
+  assert.ok(html.indexOf('1500h') < html.indexOf('1000h ★') && html.indexOf('1000h ★') < html.indexOf('500h ★'));
+  assert.ok(!html.includes('100h ★'));
+  assert.ok(html.includes('あと 17h') && html.includes('~2026-12-14?'));
+  assert.ok(html.includes(`+${dayNum('2023-06-18') - dayNum('2022-03-14')}日`));
+  assert.equal(milestoneCardsHtml([], null), '');
 });
