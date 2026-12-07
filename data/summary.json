@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-07",
- "total_min": 149286,
- "count": 6036,
+ "total_min": 149312,
+ "count": 6037,
  "minutes_by_date": {
-  "2026-12-07": 166,
+  "2026-12-07": 192,
   "2026-12-06": 128,
   "2026-12-05": 102,
   "2026-12-04": 102,
@@ -2491,8 +2491,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 15,
-   "nc": 19,
-   "min": 833
+   "nc": 20,
+   "min": 859
   },
   "2026-11": {
    "dmm": 63,
@@ -3123,7 +3123,12 @@
   },
   {
    "date": "2026-12-07",
-   "material_title": "2012:週に最低30分の運動が長生きにつながるかもしれない",
+   "material_title": "At Least 30 Minutes of Exercise per Week Could Help You Live Longer",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-07",
+   "material_title": "At Least 30 Minutes of Exercise per Week Could Help You Live Longer",
    "duration_min": 26
   },
   {
@@ -3209,11 +3214,6 @@
   {
    "date": "2026-12-04",
    "material_title": "Commuting by Car May Be Hard on Your Heart — Study",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-04",
-   "material_title": "How Eating Too Much Fat and Sugar Affects Memory",
    "duration_min": 25
   }
  ]
