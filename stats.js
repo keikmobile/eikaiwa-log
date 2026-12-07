@@ -35,9 +35,51 @@ export function summarize(lessons, asOf) {
     count: lessons.length,
     minutes_by_date: Object.fromEntries(minutesByDate(lessons)),
     by_month: byMonth(lessons),
+    milestones: milestones(lessons),
     recent: [...lessons].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20)
       .map(({ date, material_title, duration_min }) => ({ date, material_title, duration_min })),
   };
+}
+
+// The day each hourStep of total hours was first reached (100h, 200h, …), oldest first.
+// Minutes are added day by day (lesson dates, so the 25:30 rule applies). A null duration adds 0.
+export function milestones(lessons, { hourStep = 100 } = {}) {
+  const mins = minutesByDate(lessons);
+  const hours = [];
+  let total = 0;
+  for (const date of [...mins.keys()].sort()) {
+    total += mins.get(date);
+    while (total >= (hours.length + 1) * hourStep * 60) hours.push({ n: (hours.length + 1) * hourStep, date });
+  }
+  return { hours };
+}
+
+// The next step of total hours, the hours left, and a rough date from the pace of the last paceDays days up to asOf.
+// mins: Map of date → minutes. date is null when there were no lessons in that span.
+export function nextMilestone(totalMin, mins, asOf, { step = 500, paceDays = 30 } = {}) {
+  const n = (Math.floor(totalMin / 60 / step) + 1) * step;
+  const leftMin = n * 60 - totalMin;
+  const end = dayNum(asOf);
+  let recent = 0;
+  for (let d = end - paceDays + 1; d <= end; d++) recent += mins.get(dateFromNum(d)) || 0;
+  const perDay = recent / paceDays;
+  return { n, left_min: leftMin, per_day: Math.round(perDay), date: perDay > 0 ? dateFromNum(end + Math.ceil(leftMin / perDay)) : null };
+}
+
+// Milestone cards: "next" first, then every bigStep (newest first) with the date and the days since the previous one.
+// hours: summary.milestones.hours. next: nextMilestone(). Returns an HTML string ('' when there is nothing to show).
+export function milestoneCardsHtml(hours, next, { bigStep = 500 } = {}) {
+  const big = (hours || []).filter(h => h.n % bigStep === 0);
+  const cards = big.map((h, i) => {
+    const gap = i > 0 ? `+${dayNum(h.date) - dayNum(big[i - 1].date)}日` : '';
+    return `<div class="stat ms"><div class="v">${h.n}h ★</div><div class="k">${esc(h.date)}</div><div class="k">${gap}</div></div>`;
+  }).reverse();
+  if (next) {
+    const left = Math.ceil(next.left_min / 60);
+    cards.unshift(`<div class="stat ms next"><div class="k">next / 次</div><div class="v">${next.n}h</div>`
+      + `<div class="k">あと ${left}h / ${left}h left</div><div class="k">${next.date ? `~${esc(next.date)}?` : ''}</div></div>`);
+  }
+  return cards.join('');
 }
 
 // DMM counts a lesson that starts up to 25:30 (01:30 the next morning) as the previous day.
