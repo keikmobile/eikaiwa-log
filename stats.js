@@ -15,15 +15,22 @@ export function dateFromNum(n) {
   return new Date(n * DAY_MS).toISOString().slice(0, 10);
 }
 
-// Minutes per date. A lesson with duration_min null counts as a lesson day with 0 minutes.
+// Exact minutes of one lesson: from duration_sec when the export has it (NativeCamp gives MM:SS),
+// else duration_min. Can be a fraction, so sums are rounded once at the end. null → 0.
+export function lessonMinutes(l) {
+  return l.duration_sec != null ? l.duration_sec / 60 : (l.duration_min || 0);
+}
+
+// Minutes per date (rounded per day). A lesson with no duration counts as a lesson day with 0 minutes.
 export function minutesByDate(lessons) {
   const map = new Map();
-  for (const l of lessons) map.set(l.date, (map.get(l.date) || 0) + (l.duration_min || 0));
+  for (const l of lessons) map.set(l.date, (map.get(l.date) || 0) + lessonMinutes(l));
+  for (const [d, m] of map) map.set(d, Math.round(m));
   return map;
 }
 
 export function totalMinutes(lessons) {
-  return lessons.reduce((s, l) => s + (l.duration_min || 0), 0);
+  return Math.round(lessons.reduce((s, l) => s + lessonMinutes(l), 0));
 }
 
 // The only data that gets published. The raw export stays on the local machine.
@@ -96,6 +103,7 @@ export function lessonsFromHistory(payload) {
     date: lessonDate(r),
     material_title: r.material_title ?? null,
     duration_min: r.duration_min ?? null,
+    duration_sec: r.duration_sec ?? null,
     source: r.source,
   }));
 }
@@ -113,8 +121,9 @@ export function byMonth(lessons) {
   for (const l of lessons) {
     const m = out[l.date.slice(0, 7)] ||= { dmm: 0, nc: 0, min: 0 };
     m[l.source === 'nativecamp' ? 'nc' : 'dmm']++;
-    m.min += l.duration_min || 0;
+    m.min += lessonMinutes(l);
   }
+  for (const m of Object.values(out)) m.min = Math.round(m.min);
   return out;
 }
 
