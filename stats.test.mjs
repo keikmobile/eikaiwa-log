@@ -323,3 +323,23 @@ test('milestoneCardsHtml: next card first, then 500h cards newest first with day
   assert.ok(html.includes(`+${dayNum('2023-06-18') - dayNum('2022-03-14')}日`));
   assert.equal(milestoneCardsHtml([], null), '');
 });
+
+test('NC seconds: totals add duration_sec and round once (matches the NC site)', () => {
+  const payload = { schema_version: 1, records: [
+    { timestamp: '2026-10-01T08:00:00', source: 'nativecamp', duration_min: 24, duration_sec: 1470 },
+    { timestamp: '2026-10-01T09:00:00', source: 'nativecamp', duration_min: 24, duration_sec: 1470 },
+    { timestamp: '2026-10-02T09:00:00', source: 'dmm', duration_min: 25 },
+  ] };
+  const ls = lessonsFromHistory(payload);
+  assert.equal(totalMinutes(ls), 74);
+  assert.equal(minutesByDate(ls).get('2026-10-01'), 49);
+  assert.equal(byMonth(ls)['2026-10'].min, 74);
+  const s = summarize(ls);
+  assert.equal(s.total_min, 74);
+  assert.ok(!s.recent.some(r => 'duration_sec' in r));
+});
+
+test('old records without duration_sec still use duration_min', () => {
+  const ls = lessonsFromHistory({ schema_version: 1, records: [{ timestamp: '2026-10-01T08:00:00', source: 'nativecamp', duration_min: 24 }] });
+  assert.equal(totalMinutes(ls), 24);
+});
