@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-08",
- "total_min": 149362,
- "count": 6039,
+ "total_min": 149388,
+ "count": 6040,
  "minutes_by_date": {
-  "2026-12-08": 50,
+  "2026-12-08": 76,
   "2026-12-07": 192,
   "2026-12-06": 128,
   "2026-12-05": 102,
@@ -2492,8 +2492,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 17,
-   "nc": 20,
-   "min": 909
+   "nc": 21,
+   "min": 935
   },
   "2026-11": {
    "dmm": 63,
@@ -3119,12 +3119,17 @@
  "recent": [
   {
    "date": "2026-12-08",
-   "material_title": null,
+   "material_title": "2012:週に最低30分の運動が長生きにつながるかもしれない",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-08",
+   "material_title": "Human Teachers Still Better than AI at Helping You Learn",
    "duration_min": 25
   },
   {
    "date": "2026-12-08",
-   "material_title": null,
+   "material_title": "Study Finds How Workaholics Affect Workplace Culture",
    "duration_min": 25
   },
   {
@@ -3209,11 +3214,6 @@
   },
   {
    "date": "2026-12-05",
-   "material_title": "Exercise Motivation Comes From the Stomach",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-12-04",
    "material_title": "Exercise Motivation Comes From the Stomach",
    "duration_min": 26
   }
