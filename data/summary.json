@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-09",
- "total_min": 149545,
- "count": 6046,
+ "as_of": "2026-12-10",
+ "total_min": 149571,
+ "count": 6047,
  "minutes_by_date": {
-  "2026-12-09": 128,
+  "2026-12-09": 154,
   "2026-12-08": 102,
   "2026-12-07": 193,
   "2026-12-06": 128,
@@ -2493,8 +2493,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 19,
-   "nc": 25,
-   "min": 1092
+   "nc": 26,
+   "min": 1118
   },
   "2026-11": {
    "dmm": 63,
@@ -3120,7 +3120,12 @@
  "recent": [
   {
    "date": "2026-12-09",
-   "material_title": "3016:運動のモチベーションは胃から来る",
+   "material_title": "Can a Simple Habit Make Your Workdays Happier?",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-09",
+   "material_title": "Exercise Motivation Comes From the Stomach",
    "duration_min": 26
   },
   {
@@ -3207,11 +3212,6 @@
    "date": "2026-12-06",
    "material_title": "Human Teachers Still Better than AI at Helping You Learn",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-06",
-   "material_title": "More Japanese Elementary Students Are Not Reading Books",
-   "duration_min": 26
   },
   {
    "date": "2026-12-06",
