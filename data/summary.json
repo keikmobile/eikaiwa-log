@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-10",
- "total_min": 149571,
- "count": 6047,
+ "total_min": 149621,
+ "count": 6049,
  "minutes_by_date": {
+  "2026-12-10": 50,
   "2026-12-09": 154,
   "2026-12-08": 102,
   "2026-12-07": 193,
@@ -2492,9 +2493,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 19,
+   "dmm": 21,
    "nc": 26,
-   "min": 1118
+   "min": 1168
   },
   "2026-11": {
    "dmm": 63,
@@ -3119,6 +3120,16 @@
  },
  "recent": [
   {
+   "date": "2026-12-10",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-10",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-09",
    "material_title": "Can a Simple Habit Make Your Workdays Happier?",
    "duration_min": 26
@@ -3207,16 +3218,6 @@
    "date": "2026-12-07",
    "material_title": "Human Teachers Still Better than AI at Helping You Learn",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-06",
-   "material_title": "Human Teachers Still Better than AI at Helping You Learn",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-06",
-   "material_title": "More Japanese Elementary Students Are Not Reading Books",
-   "duration_min": 26
   }
  ]
 }
