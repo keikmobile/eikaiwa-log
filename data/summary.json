@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-10",
- "total_min": 149621,
- "count": 6049,
+ "total_min": 149647,
+ "count": 6050,
  "minutes_by_date": {
-  "2026-12-10": 50,
+  "2026-12-10": 76,
   "2026-12-09": 154,
   "2026-12-08": 102,
   "2026-12-07": 193,
@@ -2494,8 +2494,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 21,
-   "nc": 26,
-   "min": 1168
+   "nc": 27,
+   "min": 1194
   },
   "2026-11": {
    "dmm": 63,
@@ -3121,12 +3121,17 @@
  "recent": [
   {
    "date": "2026-12-10",
-   "material_title": null,
+   "material_title": "17433:シンプルな習慣で、出勤日をもっと幸せにすることができるのか",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-10",
+   "material_title": "Cognitive Decline Starts Later Among Newer Generations",
    "duration_min": 25
   },
   {
    "date": "2026-12-10",
-   "material_title": null,
+   "material_title": "Study Finds How Workaholics Affect Workplace Culture",
    "duration_min": 25
   },
   {
@@ -3212,11 +3217,6 @@
   {
    "date": "2026-12-07",
    "material_title": "89% of Employers Have Rejected Candidates over AI Fears",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-07",
-   "material_title": "Human Teachers Still Better than AI at Helping You Learn",
    "duration_min": 25
   }
  ]
