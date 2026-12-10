@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-10",
- "total_min": 149647,
- "count": 6050,
+ "total_min": 149673,
+ "count": 6051,
  "minutes_by_date": {
-  "2026-12-10": 76,
+  "2026-12-10": 102,
   "2026-12-09": 154,
   "2026-12-08": 102,
   "2026-12-07": 193,
@@ -2494,8 +2494,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 21,
-   "nc": 27,
-   "min": 1194
+   "nc": 28,
+   "min": 1220
   },
   "2026-11": {
    "dmm": 63,
@@ -3121,6 +3121,11 @@
  "recent": [
   {
    "date": "2026-12-10",
+   "material_title": "17433:シンプルな習慣で、出勤日をもっと幸せにすることができるのか",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-10",
    "material_title": "Can a Simple Habit Make Your Workdays Happier?",
    "duration_min": 26
   },
@@ -3213,12 +3218,7 @@
    "date": "2026-12-07",
    "material_title": "More Japanese Elementary Students Are Not Reading Books",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-07",
-   "material_title": "89% of Employers Have Rejected Candidates over AI Fears",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-10T06:00:39.777Z"
+ "exported_at": "2026-12-10T09:00:36.840Z"
 }
