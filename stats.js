@@ -413,3 +413,18 @@ export function teacherNameLeaks(records, outputs) {
   }
   return n;
 }
+
+// Is the input export older than what the site already shows? (keeps the site from going backwards)
+// published: the current data/summary.json (or null). exportedAt: exported_at of the input file.
+// Compares exported_at when both have it; otherwise the as_of dates (asOf = the input's as_of).
+// Returns a reason string when the input is older, else null. A missing or broken value never stops a run.
+// 入力のエクスポートが公開中のものより古いか（サイトが巻き戻らないように）。古ければ理由の文字列、そうでなければ null。
+export function olderThanPublished(published, exportedAt, asOf) {
+  if (!published) return null;
+  const a = Date.parse(exportedAt), b = Date.parse(published.exported_at);
+  if (!Number.isNaN(a) && !Number.isNaN(b)) {
+    return a < b ? `input exported_at ${exportedAt} is older than the site's ${published.exported_at}` : null;
+  }
+  if (asOf && published.as_of && asOf < published.as_of) return `input as_of ${asOf} is older than the site's ${published.as_of}`;
+  return null;
+}

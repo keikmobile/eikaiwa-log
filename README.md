@@ -16,8 +16,8 @@ Before committing, it checks that no teacher name from the raw file is in `data/
 書き出すのは `data/` の4ファイルだけ。生ファイルは講師名を含むので、コミットしない。
 commit の前に、生ファイルの講師名が `data/` に入っていないか確かめる（教材の題名は見ない。"May" のような名前は題名の単語でもあるため）。見つかったら `data/` を元に戻し、何も公開せず終了コード 3 で止まる。
 
-- `data/summary.json`: export day (`as_of`), total minutes, lesson count, minutes per day, lessons (DMM / NC) and minutes per month (`by_month`), last 20 lessons with date, title and minutes, and the day each 100 hours was first reached (`milestones.hours`: `n` hours and `date`; minutes are added day by day by lesson date, a lesson without minutes adds 0). When a record has `duration_sec` (NativeCamp gives the length as MM:SS), minutes come from the seconds, so the NC total matches the NC site; sums are rounded to whole minutes once (total, per day, per month). Older records without it use `duration_min`.
-  エクスポート日（`as_of`）・合計分数・レッスン数・日ごとの分数・月別のレッスン数（DMM／NC）と分数（`by_month`）・直近20件の日付・教材名・分数・100時間ごとに初めて達した日（`milestones.hours`：`n` 時間と `date`。レッスン日ごとに分数を足す。分数のないレッスンは0分）。記録に `duration_sec` があれば（NativeCamp は時間を MM:SS で出す）秒から分を出すので、NC の合計が NC のサイトと合う。合計・日ごと・月ごとに足してから一度だけ分に丸める。`duration_sec` のない古い記録は `duration_min` を使う。
+- `data/summary.json`: export day (`as_of`), export time of the input (`exported_at`, used to stop older inputs), total minutes, lesson count, minutes per day, lessons (DMM / NC) and minutes per month (`by_month`), last 20 lessons with date, title and minutes, and the day each 100 hours was first reached (`milestones.hours`: `n` hours and `date`; minutes are added day by day by lesson date, a lesson without minutes adds 0). When a record has `duration_sec` (NativeCamp gives the length as MM:SS), minutes come from the seconds, so the NC total matches the NC site; sums are rounded to whole minutes once (total, per day, per month). Older records without it use `duration_min`.
+  エクスポート日（`as_of`）・入力のエクスポート時刻（`exported_at`。古い入力を止めるのに使う）・合計分数・レッスン数・日ごとの分数・月別のレッスン数（DMM／NC）と分数（`by_month`）・直近20件の日付・教材名・分数・100時間ごとに初めて達した日（`milestones.hours`：`n` 時間と `date`。レッスン日ごとに分数を足す。分数のないレッスンは0分）。記録に `duration_sec` があれば（NativeCamp は時間を MM:SS で出す）秒から分を出すので、NC の合計が NC のサイトと合う。合計・日ごと・月ごとに足してから一度だけ分に丸める。`duration_sec` のない古い記録は `duration_min` を使う。
 - `data/dwm.json`: Daily News lessons from exactly 1 day, 1 week and 30 days before today (JST), for review. Each item has `label`, `date`, `source` and `title` (the lesson type if there is no title); `items` is empty when nothing matches. It uses the plain JST date (no 25:30 rule). If the file is not from today, the page shows "as of".
   今日（JST）からちょうど1日前・1週間前・30日前のデイリーニュース（復習用）。各項目は `label`・`date`・`source`・`title`（教材名がなければレッスン種別）。該当なしなら `items` は空。日付は JST の日付そのまま（25:30 ルールなし）。今日のファイルでなければページに「as of」を表示する。
 - `data/ranking.json`: the 15 Daily News articles you took most often, for DMM (`dmm`) and NC (`nativecamp`) separately. Each item has `title` and `count`. Lessons without a title are skipped; ties go by title order.
@@ -49,6 +49,27 @@ It writes the 4 JSON files, commits them, and pushes to `main` (the live page up
 It also runs automatically every 3 hours from a scheduler outside this repo, with `LESSON_HISTORY` pointing to the newest synced export. Running it by hand on the Mac still works.
 このリポジトリの外のスケジューラから3時間ごとに自動でも動く（`LESSON_HISTORY` で同期済みの最新のエクスポートを指定）。Mac で手で動かしてもよい。
 
+### Safe to run from two machines / 2台から動かしても大丈夫
+
+`publish.sh` first runs `git pull --ff-only`, so it always starts from the newest `main` (what the live page shows). Then:
+`publish.sh` は最初に `git pull --ff-only` をして、いつも最新の `main`（公開中のページ）から始める。そのあと:
+
+- If the input export is older than the site (`exported_at` in `data/summary.json`; older pages without it use `as_of`), it writes nothing and exits with code 4. Export again, or use `--force` to publish it anyway.
+  入力のエクスポートがサイトより古い（`data/summary.json` の `exported_at`。それが無い古いページは `as_of`）と、何も書かずにコード 4 で止まる。もう一度エクスポートするか、`--force` でそのまま公開する。
+- If the clone has uncommitted changes, or `main` has commits that are not on GitHub, it stops with code 5. Check `git status`.
+  未コミットの変更があるか、GitHub に無い commit が `main` にあると、コード 5 で止まる。`git status` を見る。
+- If someone pushed while it ran and `data/` conflicts, it drops its own commit, pushes nothing and exits with code 5. Just run it again.
+  実行中に誰かが push して `data/` が衝突したら、自分の commit を捨て、push せずにコード 5 で止まる。もう一度動かせばよい。
+
+Exit codes / 終了コード: 0 = published or no change / 公開した・変更なし, 3 = teacher name found / 講師名あり, 4 = input older than the site / 入力が古い, 5 = git could not sync / git を合わせられない.
+
+When the scheduled run is down, publish from the Mac / 自動の更新が止まっているときは Mac から:
+
+```bash
+git switch main
+./publish.sh        # reads the newest lesson-history-*.json in ~/Downloads
+```
+
 To use a specific file / ファイルを指定する:
 
 ```bash
@@ -59,6 +80,12 @@ To only write the JSON files without git (works on any branch) / git を使わ�
 
 ```bash
 ./publish.sh -n
+```
+
+To publish an input that is older than the site (for example to undo a bad update) / サイトより古い入力を公開する（間違った更新を戻すときなど）:
+
+```bash
+./publish.sh --force
 ```
 
 ## Setup / 初期設定
