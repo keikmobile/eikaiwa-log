@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { todayJst, dayNum, dateFromNum, totalMinutes, minutesByDate, summarize, lessonsFromHistory, lessonDate, dmmToday, streak, periodMinutes, dwmReview, topArticles, byMonth, heatLevel, monthlyChartSvg, addMonths, calendarMonthHtml, calendarMonthsByYear, countryCounts, countryPieSvg, dedupeRecords, teacherNameLeaks, milestones, nextMilestone, milestoneCardsHtml } from './stats.js';
+import { todayJst, dayNum, dateFromNum, totalMinutes, minutesByDate, summarize, lessonsFromHistory, lessonDate, dmmToday, streak, periodMinutes, dwmReview, topArticles, byMonth, heatLevel, monthlyChartSvg, addMonths, calendarMonthHtml, calendarMonthsByYear, countryCounts, countryPieSvg, dedupeRecords, teacherNameLeaks, milestones, nextMilestone, milestoneCardsHtml, olderThanPublished } from './stats.js';
 
 const L = (date, duration_min = 25) => ({ date, material_title: 't', material_title_ja: null, duration_min });
 
@@ -342,4 +342,17 @@ test('NC seconds: totals add duration_sec and round once (matches the NC site)',
 test('old records without duration_sec still use duration_min', () => {
   const ls = lessonsFromHistory({ schema_version: 1, records: [{ timestamp: '2026-10-01T08:00:00', source: 'nativecamp', duration_min: 24 }] });
   assert.equal(totalMinutes(ls), 24);
+});
+
+test('olderThanPublished compares exported_at, then as_of', () => {
+  const site = { as_of: '2026-12-10', exported_at: '2026-12-10T03:00:00.000Z' };
+  assert.match(olderThanPublished(site, '2026-12-10T00:00:00.000Z', '2026-12-10'), /older/);
+  assert.equal(olderThanPublished(site, '2026-12-10T03:00:00.000Z', '2026-12-10'), null); // same file again is fine
+  assert.equal(olderThanPublished(site, '2026-12-10T06:00:00.000Z', '2026-12-10'), null);
+  // site written before exported_at was saved: fall back to the date
+  assert.match(olderThanPublished({ as_of: '2026-12-10' }, '2026-12-09T03:00:00.000Z', '2026-12-09'), /as_of/);
+  assert.equal(olderThanPublished({ as_of: '2026-12-10' }, '2026-12-10T03:00:00.000Z', '2026-12-10'), null);
+  // nothing to compare: never stop
+  assert.equal(olderThanPublished(null, '2026-12-10T03:00:00.000Z', '2026-12-10'), null);
+  assert.equal(olderThanPublished(site, undefined, undefined), null);
 });
