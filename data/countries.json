@@ -1,7 +1,7 @@
 {
  "year": "2026",
  "all": {
-  "total": 6055,
+  "total": 6058,
   "countries": 113,
   "top": [
    {
@@ -45,10 +45,10 @@
     "count": 42
    }
   ],
-  "other": 837
+  "other": 840
  },
  "this_year": {
-  "total": 1218,
+  "total": 1221,
   "countries": 77,
   "top": [
    {
@@ -81,7 +81,7 @@
    },
    {
     "name": "Turkey",
-    "count": 17
+    "count": 18
    },
    {
     "name": "Venezuela",
@@ -92,6 +92,6 @@
     "count": 12
    }
   ],
-  "other": 201
+  "other": 203
  }
 }
