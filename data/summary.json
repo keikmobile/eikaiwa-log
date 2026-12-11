@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-11",
- "total_min": 149724,
- "count": 6053,
+ "total_min": 149774,
+ "count": 6055,
  "minutes_by_date": {
-  "2026-12-11": 51,
+  "2026-12-11": 101,
   "2026-12-10": 102,
   "2026-12-09": 154,
   "2026-12-08": 102,
@@ -2494,9 +2494,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 22,
+   "dmm": 24,
    "nc": 29,
-   "min": 1271
+   "min": 1321
   },
   "2026-11": {
    "dmm": 63,
@@ -3127,7 +3127,17 @@
   },
   {
    "date": "2026-12-11",
-   "material_title": "6637:神経科学が解明！シンプルな習慣で集中力と生産性を高める方法",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-11",
+   "material_title": "AI Could Create 19 Million Jobs by 2032 — Report",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-11",
+   "material_title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience",
    "duration_min": 26
   },
   {
@@ -3209,17 +3219,7 @@
    "date": "2026-12-07",
    "material_title": "At Least 30 Minutes of Exercise per Week Could Help You Live Longer",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-07",
-   "material_title": "At Least 30 Minutes of Exercise per Week Could Help You Live Longer",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-12-07",
-   "material_title": "Remote Jobs Decline, US Gender Pay Gap Unchanged",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-11T00:00:40.571Z"
+ "exported_at": "2026-12-11T03:00:37.856Z"
 }
