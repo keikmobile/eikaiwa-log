@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-11",
- "total_min": 149673,
- "count": 6051,
+ "total_min": 149724,
+ "count": 6053,
  "minutes_by_date": {
+  "2026-12-11": 51,
   "2026-12-10": 102,
   "2026-12-09": 154,
   "2026-12-08": 102,
@@ -2493,9 +2494,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 21,
-   "nc": 28,
-   "min": 1220
+   "dmm": 22,
+   "nc": 29,
+   "min": 1271
   },
   "2026-11": {
    "dmm": 63,
@@ -3120,6 +3121,16 @@
  },
  "recent": [
   {
+   "date": "2026-12-11",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-11",
+   "material_title": "6637:神経科学が解明！シンプルな習慣で集中力と生産性を高める方法",
+   "duration_min": 26
+  },
+  {
    "date": "2026-12-10",
    "material_title": "Can a Simple Habit Make Your Workdays Happier?",
    "duration_min": 26
@@ -3208,17 +3219,7 @@
    "date": "2026-12-07",
    "material_title": "Remote Jobs Decline, US Gender Pay Gap Unchanged",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-07",
-   "material_title": "Remote Jobs Decline, US Gender Pay Gap Unchanged",
-   "duration_min": 12
-  },
-  {
-   "date": "2026-12-07",
-   "material_title": "More Japanese Elementary Students Are Not Reading Books",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-10T21:00:43.761Z"
+ "exported_at": "2026-12-11T00:00:40.571Z"
 }
