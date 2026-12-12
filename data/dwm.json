@@ -1,87 +1,75 @@
 {
- "today": "2026-12-12",
+ "today": "2026-12-13",
  "items": [
   {
    "label": "1ヶ月前",
-   "date": "2026-11-12",
-   "source": "dmm",
-   "title": "AI Gives 19% Less Diverse Answers than Web Searches"
-  },
-  {
-   "label": "1ヶ月前",
-   "date": "2026-11-12",
+   "date": "2026-11-13",
    "source": "dmm",
    "title": "Healthier Salt Could Save Millions of Lives"
   },
   {
    "label": "1ヶ月前",
-   "date": "2026-11-12",
+   "date": "2026-11-13",
+   "source": "dmm",
+   "title": "Fruit and Vegetable Scraps Could Boost Health — Study"
+  },
+  {
+   "label": "1ヶ月前",
+   "date": "2026-11-13",
    "source": "nativecamp",
    "title": "Simple Habits for a Sharper Brain"
   },
   {
-   "label": "1週間前",
-   "date": "2026-12-05",
+   "label": "1ヶ月前",
+   "date": "2026-11-13",
    "source": "nativecamp",
-   "title": "Exercise Motivation Comes From the Stomach"
+   "title": "Can a Reading Challenge Help a Busy Parent Read More?"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "source": "dmm",
-   "title": "Social Media Is Making Parenting Harder — Survey"
+   "title": "Young Japanese Are Bringing Journaling Back"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-05",
-   "source": "dmm",
-   "title": "Sit-Stand Desks Improve Productivity, Study Finds"
-  },
-  {
-   "label": "1週間前",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "source": "nativecamp",
    "title": "Reading Fiction Boosts Empathy and Verbal Skills"
   },
   {
-   "label": "1日前",
-   "date": "2026-12-11",
+   "label": "1週間前",
+   "date": "2026-12-06",
    "source": "nativecamp",
-   "title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience"
+   "title": "More Japanese Elementary Students Are Not Reading Books"
   },
   {
-   "label": "1日前",
-   "date": "2026-12-11",
-   "source": "dmm",
-   "title": "AI Could Create 19 Million Jobs by 2032 — Report"
-  },
-  {
-   "label": "1日前",
-   "date": "2026-12-11",
-   "source": "dmm",
-   "title": "AI Could Create 19 Million Jobs by 2032 — Report"
-  },
-  {
-   "label": "1日前",
-   "date": "2026-12-11",
-   "source": "dmm",
-   "title": "オリジナル教材 - デイリーニュース"
-  },
-  {
-   "label": "1日前",
-   "date": "2026-12-11",
+   "label": "1週間前",
+   "date": "2026-12-06",
    "source": "nativecamp",
-   "title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience"
+   "title": "More Japanese Elementary Students Are Not Reading Books"
+  },
+  {
+   "label": "1週間前",
+   "date": "2026-12-06",
+   "source": "dmm",
+   "title": "Human Teachers Still Better than AI at Helping You Learn"
   },
   {
    "label": "1日前",
-   "date": "2026-12-11",
-   "source": "nativecamp",
-   "title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience"
+   "date": "2026-12-12",
+   "source": "dmm",
+   "title": "Earlier Social Media Use Linked with Lower Test Scores"
   },
   {
    "label": "1日前",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
+   "source": "dmm",
+   "title": "Americans Will Trade Personal Data for Discounts"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-12",
    "source": "nativecamp",
    "title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience"
   }
