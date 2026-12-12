@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-12",
- "total_min": 149887,
- "count": 6060,
+ "total_min": 149913,
+ "count": 6061,
  "minutes_by_date": {
-  "2026-12-12": 50,
+  "2026-12-12": 76,
   "2026-12-11": 164,
   "2026-12-10": 102,
   "2026-12-09": 154,
@@ -2496,8 +2496,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 26,
-   "nc": 32,
-   "min": 1433
+   "nc": 33,
+   "min": 1459
   },
   "2026-11": {
    "dmm": 63,
@@ -3123,12 +3123,17 @@
  "recent": [
   {
    "date": "2026-12-12",
-   "material_title": null,
+   "material_title": "6637:神経科学が解明！シンプルな習慣で集中力と生産性を高める方法",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-12",
+   "material_title": "Americans Will Trade Personal Data for Discounts",
    "duration_min": 25
   },
   {
    "date": "2026-12-12",
-   "material_title": null,
+   "material_title": "Earlier Social Media Use Linked with Lower Test Scores",
    "duration_min": 25
   },
   {
@@ -3215,12 +3220,7 @@
    "date": "2026-12-09",
    "material_title": "Human Teachers Still Better than AI at Helping You Learn",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-08",
-   "material_title": "Elon Musk Uses Narrative Thinking to Connect with People",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-12T06:00:35.642Z"
+ "exported_at": "2026-12-12T09:00:38.088Z"
 }
