@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-13",
- "total_min": 149963,
- "count": 6063,
+ "total_min": 149989,
+ "count": 6064,
  "minutes_by_date": {
-  "2026-12-13": 50,
+  "2026-12-13": 76,
   "2026-12-12": 76,
   "2026-12-11": 164,
   "2026-12-10": 102,
@@ -2497,8 +2497,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 28,
-   "nc": 33,
-   "min": 1509
+   "nc": 34,
+   "min": 1535
   },
   "2026-11": {
    "dmm": 63,
@@ -3124,6 +3124,11 @@
  "recent": [
   {
    "date": "2026-12-13",
+   "material_title": "6637:神経科学が解明！シンプルな習慣で集中力と生産性を高める方法",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-13",
    "material_title": "Nearly 1 in 4 Adults Around the World Meditate",
    "duration_min": 25
   },
@@ -3216,12 +3221,7 @@
    "date": "2026-12-09",
    "material_title": "Why Is Reading Fading and Hurting Our Future?",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-09",
-   "material_title": "Is Reading Books Really a Waste of Time?",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-13T06:00:50.833Z"
+ "exported_at": "2026-12-13T09:00:39.353Z"
 }
