@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-14",
- "total_min": 149989,
- "count": 6064,
+ "total_min": 150040,
+ "count": 6066,
  "minutes_by_date": {
+  "2026-12-14": 51,
   "2026-12-13": 76,
   "2026-12-12": 76,
   "2026-12-11": 164,
@@ -2496,9 +2497,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 28,
-   "nc": 34,
-   "min": 1535
+   "dmm": 29,
+   "nc": 35,
+   "min": 1586
   },
   "2026-11": {
    "dmm": 63,
@@ -3118,10 +3119,24 @@
    {
     "n": 2400,
     "date": "2026-10-21"
+   },
+   {
+    "n": 2500,
+    "date": "2026-12-14"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-14",
+   "material_title": "6637:神経科学が解明！シンプルな習慣で集中力と生産性を高める方法",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-14",
+   "material_title": null,
+   "duration_min": 25
+  },
   {
    "date": "2026-12-13",
    "material_title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience",
@@ -3211,17 +3226,7 @@
    "date": "2026-12-09",
    "material_title": "Can a Simple Habit Make Your Workdays Happier?",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-09",
-   "material_title": "Exercise Motivation Comes From the Stomach",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-12-09",
-   "material_title": "Why Is Reading Fading and Hurting Our Future?",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-13T21:00:48.694Z"
+ "exported_at": "2026-12-14T00:00:43.416Z"
 }
