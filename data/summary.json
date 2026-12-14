@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-14",
- "total_min": 150040,
- "count": 6066,
+ "total_min": 150065,
+ "count": 6067,
  "minutes_by_date": {
-  "2026-12-14": 51,
+  "2026-12-14": 76,
   "2026-12-13": 76,
   "2026-12-12": 76,
   "2026-12-11": 164,
@@ -2497,9 +2497,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 29,
+   "dmm": 30,
    "nc": 35,
-   "min": 1586
+   "min": 1611
   },
   "2026-11": {
    "dmm": 63,
@@ -3129,12 +3129,17 @@
  "recent": [
   {
    "date": "2026-12-14",
-   "material_title": "6637:神経科学が解明！シンプルな習慣で集中力と生産性を高める方法",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-14",
+   "material_title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience",
    "duration_min": 26
   },
   {
    "date": "2026-12-14",
-   "material_title": null,
+   "material_title": "Speaking More Languages May Keep Your Body Young",
    "duration_min": 25
   },
   {
@@ -3221,12 +3226,7 @@
    "date": "2026-12-10",
    "material_title": "Study Finds How Workaholics Affect Workplace Culture",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-09",
-   "material_title": "Can a Simple Habit Make Your Workdays Happier?",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-14T00:00:43.416Z"
+ "exported_at": "2026-12-14T03:00:37.889Z"
 }
