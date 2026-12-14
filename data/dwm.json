@@ -1,89 +1,83 @@
 {
- "today": "2026-12-14",
+ "today": "2026-12-15",
  "items": [
   {
    "label": "1ヶ月前",
-   "date": "2026-11-14",
+   "date": "2026-11-15",
    "source": "dmm",
-   "title": "Fruit and Vegetable Scraps Could Boost Health — Study"
+   "title": "UK Job Satisfaction Is at an All-Time Low"
   },
   {
    "label": "1ヶ月前",
-   "date": "2026-11-14",
+   "date": "2026-11-15",
    "source": "dmm",
-   "title": "DNA Study Tracks English Language's Ancient Origins"
+   "title": "How To-Do Lists Help Us Work Better"
   },
   {
    "label": "1ヶ月前",
-   "date": "2026-11-14",
+   "date": "2026-11-15",
    "source": "nativecamp",
    "title": "Can a Reading Challenge Help a Busy Parent Read More?"
   },
   {
+   "label": "1ヶ月前",
+   "date": "2026-11-15",
+   "source": "nativecamp",
+   "title": "Can a Reading Challenge Help a Busy Parent Read More?"
+  },
+  {
+   "label": "1ヶ月前",
+   "date": "2026-11-15",
+   "source": "nativecamp",
+   "title": "The Hidden Strength in Failure"
+  },
+  {
    "label": "1週間前",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
+   "source": "dmm",
+   "title": "Study Finds How Workaholics Affect Workplace Culture"
+  },
+  {
+   "label": "1週間前",
+   "date": "2026-12-08",
    "source": "dmm",
    "title": "Human Teachers Still Better than AI at Helping You Learn"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-07",
-   "source": "dmm",
-   "title": "89% of Employers Have Rejected Candidates over AI Fears"
-  },
-  {
-   "label": "1週間前",
-   "date": "2026-12-07",
-   "source": "nativecamp",
-   "title": "More Japanese Elementary Students Are Not Reading Books"
-  },
-  {
-   "label": "1週間前",
-   "date": "2026-12-07",
-   "source": "nativecamp",
-   "title": "Remote Jobs Decline, US Gender Pay Gap Unchanged"
-  },
-  {
-   "label": "1週間前",
-   "date": "2026-12-07",
-   "source": "nativecamp",
-   "title": "Remote Jobs Decline, US Gender Pay Gap Unchanged"
-  },
-  {
-   "label": "1週間前",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "source": "nativecamp",
    "title": "At Least 30 Minutes of Exercise per Week Could Help You Live Longer"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "source": "nativecamp",
-   "title": "At Least 30 Minutes of Exercise per Week Could Help You Live Longer"
-  },
-  {
-   "label": "1週間前",
-   "date": "2026-12-07",
-   "source": "nativecamp",
-   "title": "At Least 30 Minutes of Exercise per Week Could Help You Live Longer"
+   "title": "Elon Musk Uses Narrative Thinking to Connect with People"
   },
   {
    "label": "1日前",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "source": "dmm",
-   "title": "Nearly 1 in 4 Adults Around the World Meditate"
+   "title": "Speaking More Languages May Keep Your Body Young"
   },
   {
    "label": "1日前",
-   "date": "2026-12-13",
-   "source": "dmm",
-   "title": "Nearly 1 in 4 Adults Around the World Meditate"
-  },
-  {
-   "label": "1日前",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "source": "nativecamp",
    "title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-14",
+   "source": "dmm",
+   "title": "Speaking More Languages May Keep Your Body Young"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-14",
+   "source": "nativecamp",
+   "title": "Japan Needs Better English Teaching"
   }
  ]
 }
