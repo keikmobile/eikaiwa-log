@@ -1,12 +1,12 @@
 {
  "year": "2026",
  "all": {
-  "total": 6067,
+  "total": 6068,
   "countries": 114,
   "top": [
    {
     "name": "Philippines",
-    "count": 4447
+    "count": 4448
    },
    {
     "name": "Serbia",
@@ -48,12 +48,12 @@
   "other": 845
  },
  "this_year": {
-  "total": 1230,
+  "total": 1231,
   "countries": 79,
   "top": [
    {
     "name": "Philippines",
-    "count": 808
+    "count": 809
    },
    {
     "name": "Nigeria",
