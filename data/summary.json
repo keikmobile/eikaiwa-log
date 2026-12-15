@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-15",
- "total_min": 150091,
- "count": 6068,
+ "total_min": 150141,
+ "count": 6070,
  "minutes_by_date": {
+  "2026-12-15": 50,
   "2026-12-14": 102,
   "2026-12-13": 76,
   "2026-12-12": 76,
@@ -2497,9 +2498,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 30,
+   "dmm": 32,
    "nc": 36,
-   "min": 1637
+   "min": 1687
   },
   "2026-11": {
    "dmm": 63,
@@ -3128,6 +3129,16 @@
  },
  "recent": [
   {
+   "date": "2026-12-15",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-15",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-14",
    "material_title": "Japan Needs Better English Teaching",
    "duration_min": 26
@@ -3216,17 +3227,7 @@
    "date": "2026-12-10",
    "material_title": "Can a Simple Habit Make Your Workdays Happier?",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-10",
-   "material_title": "Can a Simple Habit Make Your Workdays Happier?",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-12-10",
-   "material_title": "Cognitive Decline Starts Later Among Newer Generations",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-15T00:00:38.588Z"
+ "exported_at": "2026-12-15T03:00:46.090Z"
 }
