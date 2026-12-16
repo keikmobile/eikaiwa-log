@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-16",
- "total_min": 150173,
- "count": 6072,
+ "total_min": 150198,
+ "count": 6073,
  "minutes_by_date": {
+  "2026-12-16": 25,
   "2026-12-15": 82,
   "2026-12-14": 102,
   "2026-12-13": 76,
@@ -2498,9 +2499,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 32,
+   "dmm": 33,
    "nc": 38,
-   "min": 1720
+   "min": 1745
   },
   "2026-11": {
    "dmm": 63,
@@ -3129,6 +3130,11 @@
  },
  "recent": [
   {
+   "date": "2026-12-16",
+   "material_title": "Speaking More Languages May Keep Your Body Young",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-15",
    "material_title": "Japan Needs Better English Teaching",
    "duration_min": 26
@@ -3222,12 +3228,7 @@
    "date": "2026-12-11",
    "material_title": "AI Could Create 19 Million Jobs by 2032 — Report",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-11",
-   "material_title": "AI Could Create 19 Million Jobs by 2032 — Report",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-16T00:00:36.406Z"
+ "exported_at": "2026-12-16T06:00:32.192Z"
 }
