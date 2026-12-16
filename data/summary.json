@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "total_min": 150173,
  "count": 6072,
  "minutes_by_date": {
@@ -3130,12 +3130,12 @@
  "recent": [
   {
    "date": "2026-12-15",
-   "material_title": "17803:日本には、より質の高い英語教育が必要だ",
+   "material_title": "Japan Needs Better English Teaching",
    "duration_min": 26
   },
   {
    "date": "2026-12-15",
-   "material_title": "17803:日本には、より質の高い英語教育が必要だ",
+   "material_title": "Japan Needs Better English Teaching",
    "duration_min": 6
   },
   {
@@ -3229,5 +3229,5 @@
    "duration_min": 25
   }
  ],
- "exported_at": "2026-12-15T15:00:36.122Z"
+ "exported_at": "2026-12-15T21:00:44.193Z"
 }
