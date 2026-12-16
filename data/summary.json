@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-16",
- "total_min": 150223,
- "count": 6074,
+ "total_min": 150249,
+ "count": 6075,
  "minutes_by_date": {
-  "2026-12-16": 50,
+  "2026-12-16": 76,
   "2026-12-15": 82,
   "2026-12-14": 102,
   "2026-12-13": 76,
@@ -2500,8 +2500,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 34,
-   "nc": 38,
-   "min": 1770
+   "nc": 39,
+   "min": 1796
   },
   "2026-11": {
    "dmm": 63,
@@ -3131,6 +3131,11 @@
  "recent": [
   {
    "date": "2026-12-16",
+   "material_title": "17803:日本には、より質の高い英語教育が必要だ",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-16",
    "material_title": "US Study Finds What Makes a Top Teacher",
    "duration_min": 25
   },
@@ -3223,12 +3228,7 @@
    "date": "2026-12-11",
    "material_title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience",
    "duration_min": 10
-  },
-  {
-   "date": "2026-12-11",
-   "material_title": null,
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-16T12:00:37.319Z"
+ "exported_at": "2026-12-16T15:00:37.669Z"
 }
