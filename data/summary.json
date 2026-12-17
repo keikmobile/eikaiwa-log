@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "total_min": 150351,
  "count": 6079,
  "minutes_by_date": {
@@ -3132,7 +3132,7 @@
  "recent": [
   {
    "date": "2026-12-17",
-   "material_title": "2320:科学は「運動薬」に近づいている",
+   "material_title": "Science Is Closer to an Exercise Pill",
    "duration_min": 26
   },
   {
@@ -3231,5 +3231,5 @@
    "duration_min": 25
   }
  ],
- "exported_at": "2026-12-17T15:00:38.637Z"
+ "exported_at": "2026-12-17T18:00:42.514Z"
 }
