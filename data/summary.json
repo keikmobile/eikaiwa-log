@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-17",
- "total_min": 150325,
- "count": 6078,
+ "total_min": 150351,
+ "count": 6079,
  "minutes_by_date": {
-  "2026-12-17": 76,
+  "2026-12-17": 102,
   "2026-12-16": 76,
   "2026-12-15": 82,
   "2026-12-14": 102,
@@ -2501,8 +2501,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 36,
-   "nc": 40,
-   "min": 1872
+   "nc": 41,
+   "min": 1898
   },
   "2026-11": {
    "dmm": 63,
@@ -3132,6 +3132,11 @@
  "recent": [
   {
    "date": "2026-12-17",
+   "material_title": "2320:科学は「運動薬」に近づいている",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-17",
    "material_title": "Science Is Closer to an Exercise Pill",
    "duration_min": 26
   },
@@ -3224,12 +3229,7 @@
    "date": "2026-12-12",
    "material_title": "Americans Will Trade Personal Data for Discounts",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-12",
-   "material_title": "Earlier Social Media Use Linked with Lower Test Scores",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-17T12:00:40.248Z"
+ "exported_at": "2026-12-17T15:00:38.637Z"
 }
