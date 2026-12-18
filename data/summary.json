@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-18",
- "total_min": 150427,
- "count": 6082,
+ "total_min": 150453,
+ "count": 6083,
  "minutes_by_date": {
-  "2026-12-18": 76,
+  "2026-12-18": 102,
   "2026-12-17": 102,
   "2026-12-16": 76,
   "2026-12-15": 82,
@@ -2502,8 +2502,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 38,
-   "nc": 42,
-   "min": 1974
+   "nc": 43,
+   "min": 2000
   },
   "2026-11": {
    "dmm": 63,
@@ -3133,6 +3133,11 @@
  "recent": [
   {
    "date": "2026-12-18",
+   "material_title": "2320:科学は「運動薬」に近づいている",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-18",
    "material_title": "Science Is Closer to an Exercise Pill",
    "duration_min": 26
   },
@@ -3225,12 +3230,7 @@
    "date": "2026-12-13",
    "material_title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-13",
-   "material_title": "Nearly 1 in 4 Adults Around the World Meditate",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-18T03:00:34.009Z"
+ "exported_at": "2026-12-18T06:00:42.560Z"
 }

@@ -1,7 +1,7 @@
 {
  "year": "2026",
  "all": {
-  "total": 6082,
+  "total": 6083,
   "countries": 115,
   "top": [
    {
@@ -14,7 +14,7 @@
    },
    {
     "name": "Nigeria",
-    "count": 99
+    "count": 100
    },
    {
     "name": "Indonesia",
@@ -48,7 +48,7 @@
   "other": 853
  },
  "this_year": {
-  "total": 1245,
+  "total": 1246,
   "countries": 80,
   "top": [
    {
@@ -57,7 +57,7 @@
    },
    {
     "name": "Nigeria",
-    "count": 45
+    "count": 46
    },
    {
     "name": "Pakistan",
