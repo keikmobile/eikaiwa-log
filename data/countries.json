@@ -1,7 +1,7 @@
 {
  "year": "2026",
  "all": {
-  "total": 6079,
+  "total": 6080,
   "countries": 115,
   "top": [
    {
@@ -45,10 +45,10 @@
     "count": 42
    }
   ],
-  "other": 852
+  "other": 853
  },
  "this_year": {
-  "total": 1242,
+  "total": 1243,
   "countries": 80,
   "top": [
    {
@@ -92,6 +92,6 @@
     "count": 12
    }
   ],
-  "other": 215
+  "other": 216
  }
 }
