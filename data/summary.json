@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-18",
- "total_min": 150376,
- "count": 6080,
+ "total_min": 150427,
+ "count": 6082,
  "minutes_by_date": {
-  "2026-12-18": 25,
+  "2026-12-18": 76,
   "2026-12-17": 102,
   "2026-12-16": 76,
   "2026-12-15": 82,
@@ -2501,9 +2501,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 37,
-   "nc": 41,
-   "min": 1923
+   "dmm": 38,
+   "nc": 42,
+   "min": 1974
   },
   "2026-11": {
    "dmm": 63,
@@ -3133,7 +3133,17 @@
  "recent": [
   {
    "date": "2026-12-18",
-   "material_title": null,
+   "material_title": "2320:科学は「運動薬」に近づいている",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-18",
+   "material_title": "The Bad Habits Americans Want to Break in 2027",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-18",
+   "material_title": "People Are the Key, Say Happiness Researchers",
    "duration_min": 25
   },
   {
@@ -3220,17 +3230,7 @@
    "date": "2026-12-13",
    "material_title": "Nearly 1 in 4 Adults Around the World Meditate",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-13",
-   "material_title": "Nearly 1 in 4 Adults Around the World Meditate",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-12",
-   "material_title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-17T22:05:36.475Z"
+ "exported_at": "2026-12-18T00:00:34.640Z"
 }

@@ -1,7 +1,7 @@
 {
  "year": "2026",
  "all": {
-  "total": 6080,
+  "total": 6082,
   "countries": 115,
   "top": [
    {
@@ -10,7 +10,7 @@
    },
    {
     "name": "Serbia",
-    "count": 242
+    "count": 243
    },
    {
     "name": "Nigeria",
@@ -38,7 +38,7 @@
    },
    {
     "name": "South Africa",
-    "count": 42
+    "count": 43
    },
    {
     "name": "Venezuela",
@@ -48,7 +48,7 @@
   "other": 853
  },
  "this_year": {
-  "total": 1243,
+  "total": 1245,
   "countries": 80,
   "top": [
    {
@@ -69,14 +69,14 @@
    },
    {
     "name": "South Africa",
+    "count": 23
+   },
+   {
+    "name": "Serbia",
     "count": 22
    },
    {
     "name": "India",
-    "count": 21
-   },
-   {
-    "name": "Serbia",
     "count": 21
    },
    {
