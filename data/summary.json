@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-19",
- "total_min": 150453,
- "count": 6083,
+ "total_min": 150503,
+ "count": 6085,
  "minutes_by_date": {
+  "2026-12-19": 50,
   "2026-12-18": 102,
   "2026-12-17": 102,
   "2026-12-16": 76,
@@ -2501,9 +2502,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 38,
+   "dmm": 40,
    "nc": 43,
-   "min": 2000
+   "min": 2050
   },
   "2026-11": {
    "dmm": 63,
@@ -3132,6 +3133,16 @@
  },
  "recent": [
   {
+   "date": "2026-12-19",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-19",
+   "material_title": "Japan Considers Introducing Social Media Age Checks",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-18",
    "material_title": "Science Is Closer to an Exercise Pill",
    "duration_min": 26
@@ -3220,17 +3231,7 @@
    "date": "2026-12-14",
    "material_title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-14",
-   "material_title": "Speaking More Languages May Keep Your Body Young",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-13",
-   "material_title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-18T18:00:44.976Z"
+ "exported_at": "2026-12-18T23:35:34.430Z"
 }

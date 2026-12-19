@@ -1,12 +1,12 @@
 {
  "year": "2026",
  "all": {
-  "total": 6083,
+  "total": 6085,
   "countries": 115,
   "top": [
    {
     "name": "Philippines",
-    "count": 4451
+    "count": 4452
    },
    {
     "name": "Serbia",
@@ -29,11 +29,11 @@
     "count": 69
    },
    {
-    "name": "Jamaica",
-    "count": 46
+    "name": "Zimbabwe",
+    "count": 47
    },
    {
-    "name": "Zimbabwe",
+    "name": "Jamaica",
     "count": 46
    },
    {
@@ -48,12 +48,12 @@
   "other": 853
  },
  "this_year": {
-  "total": 1246,
+  "total": 1248,
   "countries": 80,
   "top": [
    {
     "name": "Philippines",
-    "count": 812
+    "count": 813
    },
    {
     "name": "Nigeria",
@@ -92,6 +92,6 @@
     "count": 12
    }
   ],
-  "other": 216
+  "other": 217
  }
 }
