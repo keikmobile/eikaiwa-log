@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-19",
- "total_min": 150503,
- "count": 6085,
+ "total_min": 150529,
+ "count": 6086,
  "minutes_by_date": {
-  "2026-12-19": 50,
+  "2026-12-19": 76,
   "2026-12-18": 102,
   "2026-12-17": 102,
   "2026-12-16": 76,
@@ -2503,8 +2503,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 40,
-   "nc": 43,
-   "min": 2050
+   "nc": 44,
+   "min": 2076
   },
   "2026-11": {
    "dmm": 63,
@@ -3134,6 +3134,11 @@
  "recent": [
   {
    "date": "2026-12-19",
+   "material_title": "17888:日本、AIを活用して働く人々の健康維持を目指す",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-19",
    "material_title": "The Bad Habits Americans Want to Break in 2027",
    "duration_min": 25
   },
@@ -3226,12 +3231,7 @@
    "date": "2026-12-14",
    "material_title": "Speaking More Languages May Keep Your Body Young",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-14",
-   "material_title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-19T06:00:37.563Z"
+ "exported_at": "2026-12-19T09:00:43.906Z"
 }
