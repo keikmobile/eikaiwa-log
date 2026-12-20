@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-20",
- "total_min": 150529,
- "count": 6086,
+ "total_min": 150579,
+ "count": 6088,
  "minutes_by_date": {
+  "2026-12-20": 50,
   "2026-12-19": 76,
   "2026-12-18": 102,
   "2026-12-17": 102,
@@ -2502,9 +2503,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 40,
+   "dmm": 42,
    "nc": 44,
-   "min": 2076
+   "min": 2126
   },
   "2026-11": {
    "dmm": 63,
@@ -3133,6 +3134,16 @@
  },
  "recent": [
   {
+   "date": "2026-12-20",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-20",
+   "material_title": "Speaking More Languages May Keep Your Body Young",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-19",
    "material_title": "Japan Uses AI to Help Workers Stay Healthy",
    "duration_min": 26
@@ -3221,17 +3232,7 @@
    "date": "2026-12-15",
    "material_title": "Fake Positive Reviews Hurt Businesses More than Help",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-14",
-   "material_title": "Japan Needs Better English Teaching",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-12-14",
-   "material_title": "Speaking More Languages May Keep Your Body Young",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-19T21:00:51.243Z"
+ "exported_at": "2026-12-20T00:35:34.575Z"
 }

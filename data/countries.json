@@ -1,7 +1,7 @@
 {
  "year": "2026",
  "all": {
-  "total": 6086,
+  "total": 6088,
   "countries": 115,
   "top": [
    {
@@ -45,10 +45,10 @@
     "count": 42
    }
   ],
-  "other": 854
+  "other": 856
  },
  "this_year": {
-  "total": 1249,
+  "total": 1251,
   "countries": 80,
   "top": [
    {
@@ -89,9 +89,9 @@
    },
    {
     "name": "Cameroon",
-    "count": 12
+    "count": 13
    }
   ],
-  "other": 218
+  "other": 219
  }
 }
