@@ -1,59 +1,83 @@
 {
- "today": "2026-12-21",
+ "today": "2026-12-22",
  "items": [
   {
    "label": "1ヶ月前",
-   "date": "2026-11-21",
+   "date": "2026-11-22",
+   "source": "dmm",
+   "title": "Can Playing Music Make Children Smarter?"
+  },
+  {
+   "label": "1ヶ月前",
+   "date": "2026-11-22",
    "source": "dmm",
    "title": "How Your Morning Mood May Affect Your Workday"
   },
   {
    "label": "1ヶ月前",
-   "date": "2026-11-21",
-   "source": "dmm",
-   "title": "Being an Entrepreneur Linked to Longer Lifespan"
-  },
-  {
-   "label": "1ヶ月前",
-   "date": "2026-11-21",
+   "date": "2026-11-22",
    "source": "nativecamp",
    "title": "Unlocking Japanese Wisdom: Clean Homes, Healthy Habits, and Mindful Living"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "source": "dmm",
-   "title": "Speaking More Languages May Keep Your Body Young"
+   "title": "Fake Positive Reviews Hurt Businesses More than Help"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
+   "source": "dmm",
+   "title": "'Brain Stacking' Could Help You Put Down Your Phone"
+  },
+  {
+   "label": "1週間前",
+   "date": "2026-12-15",
    "source": "nativecamp",
-   "title": "How Simple Habits Help Boost Focus and Productivity According to Neuroscience"
+   "title": "Japan Needs Better English Teaching"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-14",
-   "source": "dmm",
-   "title": "Speaking More Languages May Keep Your Body Young"
-  },
-  {
-   "label": "1週間前",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "source": "nativecamp",
    "title": "Japan Needs Better English Teaching"
   },
   {
    "label": "1日前",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "source": "dmm",
-   "title": "Speaking More Languages May Keep Your Body Young"
+   "title": "US Study Finds What Makes a Top Teacher"
   },
   {
    "label": "1日前",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "source": "dmm",
-   "title": "Speaking More Languages May Keep Your Body Young"
+   "title": "The Bad Habits Americans Want to Break in 2027"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-21",
+   "source": "nativecamp",
+   "title": "Is Breakfast Really the Most Important Meal?"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-21",
+   "source": "nativecamp",
+   "title": "Is Breakfast Really the Most Important Meal?"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-21",
+   "source": "nativecamp",
+   "title": "Why Do Some Breakfast Foods Raise Cancer Risks?"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-21",
+   "source": "nativecamp",
+   "title": "Why Do Some Breakfast Foods Raise Cancer Risks?"
   }
  ]
 }
