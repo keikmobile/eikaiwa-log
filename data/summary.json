@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-21",
- "total_min": 150681,
- "count": 6092,
+ "total_min": 150733,
+ "count": 6094,
  "minutes_by_date": {
-  "2026-12-21": 102,
+  "2026-12-21": 154,
   "2026-12-20": 50,
   "2026-12-19": 76,
   "2026-12-18": 102,
@@ -2505,8 +2505,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 44,
-   "nc": 46,
-   "min": 2228
+   "nc": 48,
+   "min": 2280
   },
   "2026-11": {
    "dmm": 63,
@@ -3136,7 +3136,17 @@
  "recent": [
   {
    "date": "2026-12-21",
-   "material_title": "17883:朝食は本当に一番大切な食事なのか？",
+   "material_title": "12326:なぜ一部の朝食ががんのリスクを高めるのか？",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-21",
+   "material_title": "Why Do Some Breakfast Foods Raise Cancer Risks?",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-21",
+   "material_title": "Is Breakfast Really the Most Important Meal?",
    "duration_min": 26
   },
   {
@@ -3223,17 +3233,7 @@
    "date": "2026-12-16",
    "material_title": "Japan Needs Better English Teaching",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-16",
-   "material_title": "US Study Finds What Makes a Top Teacher",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-16",
-   "material_title": "Speaking More Languages May Keep Your Body Young",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-21T03:00:36.642Z"
+ "exported_at": "2026-12-21T07:04:44.358Z"
 }
