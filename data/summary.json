@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-21",
- "total_min": 150579,
- "count": 6088,
+ "total_min": 150629,
+ "count": 6090,
  "minutes_by_date": {
+  "2026-12-21": 50,
   "2026-12-20": 50,
   "2026-12-19": 76,
   "2026-12-18": 102,
@@ -2503,9 +2504,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 42,
+   "dmm": 44,
    "nc": 44,
-   "min": 2126
+   "min": 2176
   },
   "2026-11": {
    "dmm": 63,
@@ -3134,6 +3135,16 @@
  },
  "recent": [
   {
+   "date": "2026-12-21",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-21",
+   "material_title": "US Study Finds What Makes a Top Teacher",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-20",
    "material_title": "Speaking More Languages May Keep Your Body Young",
    "duration_min": 25
@@ -3222,17 +3233,7 @@
    "date": "2026-12-15",
    "material_title": "Japan Needs Better English Teaching",
    "duration_min": 6
-  },
-  {
-   "date": "2026-12-15",
-   "material_title": "'Brain Stacking' Could Help You Put Down Your Phone",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-15",
-   "material_title": "Fake Positive Reviews Hurt Businesses More than Help",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-20T21:00:57.557Z"
+ "exported_at": "2026-12-21T00:35:35.924Z"
 }
