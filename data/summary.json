@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-22",
- "total_min": 150759,
- "count": 6095,
+ "total_min": 150784,
+ "count": 6096,
  "minutes_by_date": {
+  "2026-12-22": 25,
   "2026-12-21": 180,
   "2026-12-20": 50,
   "2026-12-19": 76,
@@ -2504,9 +2505,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 44,
+   "dmm": 45,
    "nc": 49,
-   "min": 2306
+   "min": 2331
   },
   "2026-11": {
    "dmm": 63,
@@ -3135,6 +3136,11 @@
  },
  "recent": [
   {
+   "date": "2026-12-22",
+   "material_title": "Study Explores Why Some Toddlers Know More Words",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-21",
    "material_title": "Why Do Some Breakfast Foods Raise Cancer Risks?",
    "duration_min": 26
@@ -3228,12 +3234,7 @@
    "date": "2026-12-17",
    "material_title": "Speaking More Languages May Keep Your Body Young",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-17",
-   "material_title": "Cocoa in Crisis: Why Chocolate Is Changing",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-21T18:00:46.980Z"
+ "exported_at": "2026-12-21T23:35:35.472Z"
 }
