@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-22",
- "total_min": 150835,
- "count": 6098,
+ "total_min": 150861,
+ "count": 6099,
  "minutes_by_date": {
-  "2026-12-22": 76,
+  "2026-12-22": 102,
   "2026-12-21": 180,
   "2026-12-20": 50,
   "2026-12-19": 76,
@@ -2506,8 +2506,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 46,
-   "nc": 50,
-   "min": 2382
+   "nc": 51,
+   "min": 2408
   },
   "2026-11": {
    "dmm": 63,
@@ -3142,6 +3142,11 @@
   },
   {
    "date": "2026-12-22",
+   "material_title": "Why Multitasking Is So Hard for the Brain",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-22",
    "material_title": "More Walks Better for Blood Sugar than Long Walks",
    "duration_min": 25
   },
@@ -3229,12 +3234,7 @@
    "date": "2026-12-18",
    "material_title": "People Are the Key, Say Happiness Researchers",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-17",
-   "material_title": "Science Is Closer to an Exercise Pill",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-22T03:00:37.335Z"
+ "exported_at": "2026-12-22T06:00:45.970Z"
 }
