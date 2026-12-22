@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-22",
- "total_min": 150939,
- "count": 6102,
+ "total_min": 150965,
+ "count": 6103,
  "minutes_by_date": {
-  "2026-12-22": 180,
+  "2026-12-22": 206,
   "2026-12-21": 180,
   "2026-12-20": 50,
   "2026-12-19": 76,
@@ -2506,8 +2506,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 46,
-   "nc": 54,
-   "min": 2486
+   "nc": 55,
+   "min": 2512
   },
   "2026-11": {
    "dmm": 63,
@@ -3142,6 +3142,11 @@
   },
   {
    "date": "2026-12-22",
+   "material_title": "Why Does Writing By Hand Help The Brain?",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-22",
    "material_title": "Why Multitasking Is So Hard for the Brain",
    "duration_min": 26
   },
@@ -3229,12 +3234,7 @@
    "date": "2026-12-19",
    "material_title": "Japan Considers Introducing Social Media Age Checks",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-18",
-   "material_title": "Science Is Closer to an Exercise Pill",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-22T09:00:39.428Z"
+ "exported_at": "2026-12-22T12:00:38.451Z"
 }
