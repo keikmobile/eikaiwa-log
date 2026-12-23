@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-23",
- "total_min": 151093,
- "count": 6108,
+ "total_min": 151119,
+ "count": 6109,
  "minutes_by_date": {
-  "2026-12-23": 128,
+  "2026-12-23": 154,
   "2026-12-22": 206,
   "2026-12-21": 180,
   "2026-12-20": 50,
@@ -2507,8 +2507,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 48,
-   "nc": 58,
-   "min": 2640
+   "nc": 59,
+   "min": 2666
   },
   "2026-11": {
    "dmm": 63,
@@ -3138,6 +3138,11 @@
  "recent": [
   {
    "date": "2026-12-23",
+   "material_title": "What Makes a Good Teacher?",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-23",
    "material_title": "Why Do Unfinished Tasks Stay on Our Minds?",
    "duration_min": 26
   },
@@ -3230,12 +3235,7 @@
    "date": "2026-12-21",
    "material_title": "The Bad Habits Americans Want to Break in 2027",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-21",
-   "material_title": "US Study Finds What Makes a Top Teacher",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-23T09:00:40.547Z"
+ "exported_at": "2026-12-23T14:11:53.230Z"
 }
