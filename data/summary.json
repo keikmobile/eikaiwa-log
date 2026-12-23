@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-23",
- "total_min": 150965,
- "count": 6103,
+ "total_min": 151015,
+ "count": 6105,
  "minutes_by_date": {
+  "2026-12-23": 50,
   "2026-12-22": 206,
   "2026-12-21": 180,
   "2026-12-20": 50,
@@ -2505,9 +2506,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 46,
+   "dmm": 48,
    "nc": 55,
-   "min": 2512
+   "min": 2562
   },
   "2026-11": {
    "dmm": 63,
@@ -3136,6 +3137,16 @@
  },
  "recent": [
   {
+   "date": "2026-12-23",
+   "material_title": null,
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-23",
+   "material_title": "AI Users Worry They'll Stop Thinking for Themselves",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-22",
    "material_title": "Why Does Writing By Hand Help The Brain?",
    "duration_min": 26
@@ -3224,17 +3235,7 @@
    "date": "2026-12-19",
    "material_title": "Japan Uses AI to Help Workers Stay Healthy",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-19",
-   "material_title": "The Bad Habits Americans Want to Break in 2027",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-19",
-   "material_title": "Japan Considers Introducing Social Media Age Checks",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-22T18:00:52.091Z"
+ "exported_at": "2026-12-22T23:35:36.475Z"
 }
