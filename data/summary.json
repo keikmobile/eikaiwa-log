@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-24",
- "total_min": 151119,
- "count": 6109,
+ "total_min": 151195,
+ "count": 6112,
  "minutes_by_date": {
+  "2026-12-24": 76,
   "2026-12-23": 154,
   "2026-12-22": 206,
   "2026-12-21": 180,
@@ -2506,9 +2507,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 48,
-   "nc": 59,
-   "min": 2666
+   "dmm": 50,
+   "nc": 60,
+   "min": 2742
   },
   "2026-11": {
    "dmm": 63,
@@ -3137,6 +3138,21 @@
  },
  "recent": [
   {
+   "date": "2026-12-24",
+   "material_title": "11929:自然なスナック：がんに対する日々の防御",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-24",
+   "material_title": "Brits Use Social Media Posts and Memes to Feel Better",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-24",
+   "material_title": "The Bad Habits Americans Want to Break in 2027",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-23",
    "material_title": "What Makes a Good Teacher?",
    "duration_min": 26
@@ -3220,22 +3236,7 @@
    "date": "2026-12-21",
    "material_title": "Why Do Some Breakfast Foods Raise Cancer Risks?",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-21",
-   "material_title": "Is Breakfast Really the Most Important Meal?",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-12-21",
-   "material_title": "Is Breakfast Really the Most Important Meal?",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-12-21",
-   "material_title": "The Bad Habits Americans Want to Break in 2027",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-23T21:00:53.082Z"
+ "exported_at": "2026-12-24T02:05:09.488Z"
 }
