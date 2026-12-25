@@ -1,71 +1,83 @@
 {
- "today": "2026-12-25",
+ "today": "2026-12-26",
  "items": [
   {
    "label": "1ヶ月前",
-   "date": "2026-11-25",
+   "date": "2026-11-26",
    "source": "dmm",
-   "title": "Cranberry Juice May Fight Tooth Decay — Study"
+   "title": "More Time in Light Could Reduce Dementia Risk"
   },
   {
    "label": "1ヶ月前",
-   "date": "2026-11-25",
+   "date": "2026-11-26",
    "source": "dmm",
    "title": "Study Finds Greatest Predictors of Good Reading Skills"
   },
   {
    "label": "1ヶ月前",
-   "date": "2026-11-25",
+   "date": "2026-11-26",
    "source": "nativecamp",
    "title": "Fall’s Secret Reading Habits: What Book Lovers Won’t Admit"
   },
   {
    "label": "1ヶ月前",
-   "date": "2026-11-25",
+   "date": "2026-11-26",
    "source": "nativecamp",
-   "title": "Fall’s Secret Reading Habits: What Book Lovers Won’t Admit"
+   "title": "The Brain Benefits of Fasting"
+  },
+  {
+   "label": "1ヶ月前",
+   "date": "2026-11-26",
+   "source": "nativecamp",
+   "title": "Can We Reclaim the Joy of Reading in a Busy World?"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "source": "dmm",
-   "title": "People Are the Key, Say Happiness Researchers"
+   "title": "Japan Considers Introducing Social Media Age Checks"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "source": "dmm",
    "title": "The Bad Habits Americans Want to Break in 2027"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "source": "nativecamp",
-   "title": "Science Is Closer to an Exercise Pill"
-  },
-  {
-   "label": "1週間前",
-   "date": "2026-12-18",
-   "source": "nativecamp",
-   "title": "Science Is Closer to an Exercise Pill"
+   "title": "Japan Uses AI to Help Workers Stay Healthy"
   },
   {
    "label": "1日前",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "source": "dmm",
-   "title": "The Bad Habits Americans Want to Break in 2027"
+   "title": "AI Users Worry They'll Stop Thinking for Themselves"
   },
   {
    "label": "1日前",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "source": "dmm",
-   "title": "Brits Use Social Media Posts and Memes to Feel Better"
+   "title": "Japan Considers Introducing Social Media Age Checks"
   },
   {
    "label": "1日前",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "source": "nativecamp",
    "title": "Natural Snacks: Your Daily Defense Against Cancer"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-25",
+   "source": "nativecamp",
+   "title": "Natural Snacks: Your Daily Defense Against Cancer"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-25",
+   "source": "nativecamp",
+   "title": "Why Japan Needs More Than Silent Guesswork"
   }
  ]
 }
