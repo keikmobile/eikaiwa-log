@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-25",
- "total_min": 151195,
- "count": 6112,
+ "total_min": 151271,
+ "count": 6115,
  "minutes_by_date": {
+  "2026-12-25": 76,
   "2026-12-24": 76,
   "2026-12-23": 154,
   "2026-12-22": 206,
@@ -2507,9 +2508,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 50,
-   "nc": 60,
-   "min": 2742
+   "dmm": 52,
+   "nc": 61,
+   "min": 2818
   },
   "2026-11": {
    "dmm": 63,
@@ -3138,6 +3139,21 @@
  },
  "recent": [
   {
+   "date": "2026-12-25",
+   "material_title": "11929:自然なスナック：がんに対する日々の防御",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-25",
+   "material_title": "Japan Considers Introducing Social Media Age Checks",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-25",
+   "material_title": "AI Users Worry They'll Stop Thinking for Themselves",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-24",
    "material_title": "Natural Snacks: Your Daily Defense Against Cancer",
    "duration_min": 26
@@ -3221,22 +3237,7 @@
    "date": "2026-12-22",
    "material_title": "Study Explores Why Some Toddlers Know More Words",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-21",
-   "material_title": "Why Do Some Breakfast Foods Raise Cancer Risks?",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-12-21",
-   "material_title": "Why Do Some Breakfast Foods Raise Cancer Risks?",
-   "duration_min": 26
-  },
-  {
-   "date": "2026-12-21",
-   "material_title": "Why Do Some Breakfast Foods Raise Cancer Risks?",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-25T00:00:43.587Z"
+ "exported_at": "2026-12-25T05:41:51.975Z"
 }
