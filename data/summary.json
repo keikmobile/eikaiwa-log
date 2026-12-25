@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-25",
- "total_min": 151271,
- "count": 6115,
+ "total_min": 151323,
+ "count": 6117,
  "minutes_by_date": {
-  "2026-12-25": 76,
+  "2026-12-25": 128,
   "2026-12-24": 76,
   "2026-12-23": 154,
   "2026-12-22": 206,
@@ -2509,8 +2509,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 52,
-   "nc": 61,
-   "min": 2818
+   "nc": 63,
+   "min": 2870
   },
   "2026-11": {
    "dmm": 63,
@@ -3140,7 +3140,17 @@
  "recent": [
   {
    "date": "2026-12-25",
-   "material_title": "11929:自然なスナック：がんに対する日々の防御",
+   "material_title": "17535:日本で「察する」だけでは足りない理由",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-25",
+   "material_title": "Natural Snacks: Your Daily Defense Against Cancer",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-25",
+   "material_title": "Natural Snacks: Your Daily Defense Against Cancer",
    "duration_min": 26
   },
   {
@@ -3227,17 +3237,7 @@
    "date": "2026-12-22",
    "material_title": "Why Multitasking Is So Hard for the Brain",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-22",
-   "material_title": "More Walks Better for Blood Sugar than Long Walks",
-   "duration_min": 25
-  },
-  {
-   "date": "2026-12-22",
-   "material_title": "Study Explores Why Some Toddlers Know More Words",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-25T05:41:51.975Z"
+ "exported_at": "2026-12-25T08:02:26.080Z"
 }
