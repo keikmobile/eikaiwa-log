@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-26",
- "total_min": 151425,
- "count": 6121,
+ "total_min": 151451,
+ "count": 6122,
  "minutes_by_date": {
-  "2026-12-26": 102,
+  "2026-12-26": 128,
   "2026-12-25": 128,
   "2026-12-24": 76,
   "2026-12-23": 154,
@@ -2510,8 +2510,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 54,
-   "nc": 65,
-   "min": 2972
+   "nc": 66,
+   "min": 2998
   },
   "2026-11": {
    "dmm": 63,
@@ -3141,6 +3141,11 @@
  "recent": [
   {
    "date": "2026-12-26",
+   "material_title": "17905:なぜマルチタスクは脳にとってこれほど難しいのか",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-26",
    "material_title": "Skill, Age and the Science of Multitasking",
    "duration_min": 26
   },
@@ -3233,12 +3238,7 @@
    "date": "2026-12-22",
    "material_title": "Why Does Writing By Hand Help The Brain?",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-22",
-   "material_title": "Why Does Writing By Hand Help The Brain?",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-26T12:00:32.447Z"
+ "exported_at": "2026-12-26T13:20:06.189Z"
 }
