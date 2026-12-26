@@ -323,7 +323,7 @@ const JA = `フィリピン=Philippines,セルビア=Serbia,ボスニア・ヘ�
 ポルトガル=Portugal,オランダ=Netherlands,ベルギー=Belgium,スイス=Switzerland,オーストリア=Austria,スウェーデン=Sweden,ノルウェー=Norway,
 デンマーク=Denmark,フィンランド=Finland,アメリカ=United States,カナダ=Canada,メキシコ=Mexico,ブラジル=Brazil,アルゼンチン=Argentina,
 ペルー=Peru,コロンビア=Colombia,チリ=Chile,ベネズエラ=Venezuela,ジャマイカ=Jamaica,トリニダード・トバゴ=Trinidad and Tobago,
-南アフリカ=South Africa,ジンバブエ=Zimbabwe,ケニア=Kenya,セーシェル=Seychelles,ナイジェリア=Nigeria,ウガンダ=Uganda,タンザニア=Tanzania,ガーナ=Ghana,
+南アフリカ=South Africa,ジンバブエ=Zimbabwe,ケニア=Kenya,セーシェル=Seychelles,ナイジェリア=Nigeria,ウガンダ=Uganda,タンザニア=Tanzania,ガーナ=Ghana,コートジボワール=Côte d'Ivoire,
 カメルーン=Cameroon,ザンビア=Zambia,ボツワナ=Botswana,ナミビア=Namibia,エチオピア=Ethiopia,ルワンダ=Rwanda,エジプト=Egypt,モロッコ=Morocco,
 チュニジア=Tunisia,オーストラリア=Australia,ニュージーランド=New Zealand,日本=Japan,韓国=South Korea,中国=China,台湾=Taiwan,香港=Hong Kong,
 モンゴル=Mongolia,ベトナム=Vietnam,タイ=Thailand,マレーシア=Malaysia,シンガポール=Singapore,インドネシア=Indonesia,インド=India,
