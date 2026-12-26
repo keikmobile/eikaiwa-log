@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-26",
- "total_min": 151399,
- "count": 6120,
+ "total_min": 151425,
+ "count": 6121,
  "minutes_by_date": {
-  "2026-12-26": 76,
+  "2026-12-26": 102,
   "2026-12-25": 128,
   "2026-12-24": 76,
   "2026-12-23": 154,
@@ -2510,8 +2510,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 54,
-   "nc": 64,
-   "min": 2946
+   "nc": 65,
+   "min": 2972
   },
   "2026-11": {
    "dmm": 63,
@@ -3141,7 +3141,12 @@
  "recent": [
   {
    "date": "2026-12-26",
-   "material_title": "17535:日本で「察する」だけでは足りない理由",
+   "material_title": "4627:スキル、年齢、マルチタスクの科学",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-26",
+   "material_title": "Why Japan Needs More Than Silent Guesswork",
    "duration_min": 26
   },
   {
@@ -3233,12 +3238,7 @@
    "date": "2026-12-22",
    "material_title": "Why Does Writing By Hand Help The Brain?",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-22",
-   "material_title": "Why Multitasking Is So Hard for the Brain",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-26T08:26:59.357Z"
+ "exported_at": "2026-12-26T11:53:57.140Z"
 }
