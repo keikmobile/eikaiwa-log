@@ -356,3 +356,8 @@ test('olderThanPublished compares exported_at, then as_of', () => {
   assert.equal(olderThanPublished(null, '2026-12-10T03:00:00.000Z', '2026-12-10'), null);
   assert.equal(olderThanPublished(site, undefined, undefined), null);
 });
+
+test("countryCounts: コートジボワール becomes Côte d'Ivoire", () => {
+  const c = countryCounts([{ source: 'dmm', timestamp: '2026-12-26T10:00:00', teacher_country: 'コートジボワール' }]);
+  assert.deepEqual(c.top, [{ name: "Côte d'Ivoire", count: 1 }]);
+});
