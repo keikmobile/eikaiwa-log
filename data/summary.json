@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-27",
- "total_min": 151451,
- "count": 6122,
+ "total_min": 151476,
+ "count": 6123,
  "minutes_by_date": {
+  "2026-12-27": 25,
   "2026-12-26": 128,
   "2026-12-25": 128,
   "2026-12-24": 76,
@@ -2509,9 +2510,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 54,
+   "dmm": 55,
    "nc": 66,
-   "min": 2998
+   "min": 3023
   },
   "2026-11": {
    "dmm": 63,
@@ -3140,6 +3141,11 @@
  },
  "recent": [
   {
+   "date": "2026-12-27",
+   "material_title": "Employees Think 9-to-5 Workday Will Soon Be Obsolete",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-26",
    "material_title": "Why Multitasking Is So Hard for the Brain",
    "duration_min": 26
@@ -3233,12 +3239,7 @@
    "date": "2026-12-23",
    "material_title": "AI Users Worry They'll Stop Thinking for Themselves",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-22",
-   "material_title": "Why Does Writing By Hand Help The Brain?",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-26T18:00:54.786Z"
+ "exported_at": "2026-12-26T23:57:00.367Z"
 }
