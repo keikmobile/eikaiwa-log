@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-26",
- "total_min": 151373,
- "count": 6119,
+ "total_min": 151399,
+ "count": 6120,
  "minutes_by_date": {
-  "2026-12-26": 50,
+  "2026-12-26": 76,
   "2026-12-25": 128,
   "2026-12-24": 76,
   "2026-12-23": 154,
@@ -2510,8 +2510,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 54,
-   "nc": 63,
-   "min": 2920
+   "nc": 64,
+   "min": 2946
   },
   "2026-11": {
    "dmm": 63,
@@ -3141,6 +3141,11 @@
  "recent": [
   {
    "date": "2026-12-26",
+   "material_title": "17535:日本で「察する」だけでは足りない理由",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-26",
    "material_title": "Employees Think 9-to-5 Workday Will Soon Be Obsolete",
    "duration_min": 25
   },
@@ -3233,12 +3238,7 @@
    "date": "2026-12-22",
    "material_title": "Why Multitasking Is So Hard for the Brain",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-22",
-   "material_title": "Why Multitasking Is So Hard for the Brain",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-26T04:26:46.265Z"
+ "exported_at": "2026-12-26T08:26:59.357Z"
 }
