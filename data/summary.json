@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-28",
- "total_min": 151579,
- "count": 6127,
+ "total_min": 151604,
+ "count": 6128,
  "minutes_by_date": {
+  "2026-12-28": 25,
   "2026-12-27": 128,
   "2026-12-26": 128,
   "2026-12-25": 128,
@@ -2510,9 +2511,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 56,
+   "dmm": 57,
    "nc": 69,
-   "min": 3126
+   "min": 3151
   },
   "2026-11": {
    "dmm": 63,
@@ -3141,6 +3142,11 @@
  },
  "recent": [
   {
+   "date": "2026-12-28",
+   "material_title": "Be Direct, No Emoji: What to Avoid in Work Emails",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-27",
    "material_title": "Study Says Smartphone Reminders Could Improve Memory, Not Harm It",
    "duration_min": 26
@@ -3234,12 +3240,7 @@
    "date": "2026-12-23",
    "material_title": "What Makes a Good Teacher?",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-23",
-   "material_title": "Why Do Unfinished Tasks Stay on Our Minds?",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-27T18:00:43.959Z"
+ "exported_at": "2026-12-27T23:26:48.599Z"
 }
