@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-27",
- "total_min": 151527,
- "count": 6125,
+ "total_min": 151553,
+ "count": 6126,
  "minutes_by_date": {
-  "2026-12-27": 76,
+  "2026-12-27": 102,
   "2026-12-26": 128,
   "2026-12-25": 128,
   "2026-12-24": 76,
@@ -2511,8 +2511,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 56,
-   "nc": 67,
-   "min": 3074
+   "nc": 68,
+   "min": 3100
   },
   "2026-11": {
    "dmm": 63,
@@ -3142,6 +3142,11 @@
  "recent": [
   {
    "date": "2026-12-27",
+   "material_title": "17200:担任をチームで受け持つ、日本の学校の試み",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-27",
    "material_title": "Why Multitasking Is So Hard for the Brain",
    "duration_min": 26
   },
@@ -3234,12 +3239,7 @@
    "date": "2026-12-23",
    "material_title": "Why Do Unfinished Tasks Stay on Our Minds?",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-23",
-   "material_title": "Why Do Unfinished Tasks Stay on Our Minds?",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-27T06:00:45.408Z"
+ "exported_at": "2026-12-27T08:01:27.372Z"
 }
