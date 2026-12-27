@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-27",
- "total_min": 151553,
- "count": 6126,
+ "total_min": 151579,
+ "count": 6127,
  "minutes_by_date": {
-  "2026-12-27": 102,
+  "2026-12-27": 128,
   "2026-12-26": 128,
   "2026-12-25": 128,
   "2026-12-24": 76,
@@ -2511,8 +2511,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 56,
-   "nc": 68,
-   "min": 3100
+   "nc": 69,
+   "min": 3126
   },
   "2026-11": {
    "dmm": 63,
@@ -3142,6 +3142,11 @@
  "recent": [
   {
    "date": "2026-12-27",
+   "material_title": "2469:スマートフォンのリマインダーは記憶力を低下させるのではなく、向上させる可能性があるという研究結果",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-27",
    "material_title": "Japanese Schools Try Teams of Homeroom Teachers",
    "duration_min": 26
   },
@@ -3234,12 +3239,7 @@
    "date": "2026-12-23",
    "material_title": "Why Do Unfinished Tasks Stay on Our Minds?",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-23",
-   "material_title": "Why Do Unfinished Tasks Stay on Our Minds?",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-27T09:00:41.135Z"
+ "exported_at": "2026-12-27T10:36:18.981Z"
 }
