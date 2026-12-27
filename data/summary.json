@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-27",
- "total_min": 151476,
- "count": 6123,
+ "total_min": 151501,
+ "count": 6124,
  "minutes_by_date": {
-  "2026-12-27": 25,
+  "2026-12-27": 50,
   "2026-12-26": 128,
   "2026-12-25": 128,
   "2026-12-24": 76,
@@ -2510,9 +2510,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 55,
+   "dmm": 56,
    "nc": 66,
-   "min": 3023
+   "min": 3048
   },
   "2026-11": {
    "dmm": 63,
@@ -3142,6 +3142,11 @@
  "recent": [
   {
    "date": "2026-12-27",
+   "material_title": "Japan Considers Introducing Social Media Age Checks",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-27",
    "material_title": "Employees Think 9-to-5 Workday Will Soon Be Obsolete",
    "duration_min": 25
   },
@@ -3234,12 +3239,7 @@
    "date": "2026-12-23",
    "material_title": "The Bad Habits Americans Want to Break in 2027",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-23",
-   "material_title": "AI Users Worry They'll Stop Thinking for Themselves",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-27T00:00:29.019Z"
+ "exported_at": "2026-12-27T00:26:52.220Z"
 }
