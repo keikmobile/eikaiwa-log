@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-28",
- "total_min": 151604,
- "count": 6128,
+ "total_min": 151629,
+ "count": 6129,
  "minutes_by_date": {
-  "2026-12-28": 25,
+  "2026-12-28": 50,
   "2026-12-27": 128,
   "2026-12-26": 128,
   "2026-12-25": 128,
@@ -2511,9 +2511,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 57,
+   "dmm": 58,
    "nc": 69,
-   "min": 3151
+   "min": 3176
   },
   "2026-11": {
    "dmm": 63,
@@ -3143,6 +3143,11 @@
  "recent": [
   {
    "date": "2026-12-28",
+   "material_title": "AI Users Worry They'll Stop Thinking for Themselves",
+   "duration_min": 25
+  },
+  {
+   "date": "2026-12-28",
    "material_title": "Be Direct, No Emoji: What to Avoid in Work Emails",
    "duration_min": 25
   },
@@ -3235,12 +3240,7 @@
    "date": "2026-12-24",
    "material_title": "The Bad Habits Americans Want to Break in 2027",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-23",
-   "material_title": "What Makes a Good Teacher?",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-27T23:26:48.599Z"
+ "exported_at": "2026-12-27T23:56:43.924Z"
 }
