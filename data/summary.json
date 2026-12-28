@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-28",
- "total_min": 151681,
- "count": 6131,
+ "total_min": 151707,
+ "count": 6132,
  "minutes_by_date": {
-  "2026-12-28": 102,
+  "2026-12-28": 128,
   "2026-12-27": 128,
   "2026-12-26": 128,
   "2026-12-25": 128,
@@ -2512,8 +2512,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 58,
-   "nc": 71,
-   "min": 3228
+   "nc": 72,
+   "min": 3254
   },
   "2026-11": {
    "dmm": 63,
@@ -3143,6 +3143,11 @@
  "recent": [
   {
    "date": "2026-12-28",
+   "material_title": "17856:日本は学校における情報技術の授業時間を増やす計画",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-28",
    "material_title": "Could Gut Bacteria Raise Your Cancer Risk?",
    "duration_min": 26
   },
@@ -3235,12 +3240,7 @@
    "date": "2026-12-25",
    "material_title": "AI Users Worry They'll Stop Thinking for Themselves",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-24",
-   "material_title": "Natural Snacks: Your Daily Defense Against Cancer",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-28T06:00:42.827Z"
+ "exported_at": "2026-12-28T08:03:35.722Z"
 }
