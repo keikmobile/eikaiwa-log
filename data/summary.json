@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-28",
- "total_min": 151629,
- "count": 6129,
+ "total_min": 151655,
+ "count": 6130,
  "minutes_by_date": {
-  "2026-12-28": 50,
+  "2026-12-28": 76,
   "2026-12-27": 128,
   "2026-12-26": 128,
   "2026-12-25": 128,
@@ -2512,8 +2512,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 58,
-   "nc": 69,
-   "min": 3176
+   "nc": 70,
+   "min": 3202
   },
   "2026-11": {
    "dmm": 63,
@@ -3143,6 +3143,11 @@
  "recent": [
   {
    "date": "2026-12-28",
+   "material_title": "2469:スマートフォンのリマインダーは記憶力を低下させるのではなく、向上させる可能性があるという研究結果",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-28",
    "material_title": "AI Users Worry They'll Stop Thinking for Themselves",
    "duration_min": 25
   },
@@ -3235,12 +3240,7 @@
    "date": "2026-12-24",
    "material_title": "Brits Use Social Media Posts and Memes to Feel Better",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-24",
-   "material_title": "The Bad Habits Americans Want to Break in 2027",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-28T00:00:28.912Z"
+ "exported_at": "2026-12-28T00:49:39.481Z"
 }
