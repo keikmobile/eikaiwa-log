@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-29",
- "total_min": 151707,
- "count": 6132,
+ "total_min": 151732,
+ "count": 6133,
  "minutes_by_date": {
+  "2026-12-29": 25,
   "2026-12-28": 128,
   "2026-12-27": 128,
   "2026-12-26": 128,
@@ -2511,9 +2512,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 58,
+   "dmm": 59,
    "nc": 72,
-   "min": 3254
+   "min": 3279
   },
   "2026-11": {
    "dmm": 63,
@@ -3142,6 +3143,11 @@
  },
  "recent": [
   {
+   "date": "2026-12-29",
+   "material_title": "AI Users Worry They'll Stop Thinking for Themselves",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-28",
    "material_title": "Japan Plans to Give More Class Time to Information Technology in Schools",
    "duration_min": 26
@@ -3235,12 +3241,7 @@
    "date": "2026-12-25",
    "material_title": "Japan Considers Introducing Social Media Age Checks",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-25",
-   "material_title": "AI Users Worry They'll Stop Thinking for Themselves",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-28T18:00:53.452Z"
+ "exported_at": "2026-12-28T23:56:52.424Z"
 }
