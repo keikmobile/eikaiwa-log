@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-28",
- "total_min": 151655,
- "count": 6130,
+ "total_min": 151681,
+ "count": 6131,
  "minutes_by_date": {
-  "2026-12-28": 76,
+  "2026-12-28": 102,
   "2026-12-27": 128,
   "2026-12-26": 128,
   "2026-12-25": 128,
@@ -2512,8 +2512,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 58,
-   "nc": 70,
-   "min": 3202
+   "nc": 71,
+   "min": 3228
   },
   "2026-11": {
    "dmm": 63,
@@ -3143,6 +3143,11 @@
  "recent": [
   {
    "date": "2026-12-28",
+   "material_title": "9331:腸内細菌はがんのリスクを高める可能性があるのか？",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-28",
    "material_title": "Study Says Smartphone Reminders Could Improve Memory, Not Harm It",
    "duration_min": 26
   },
@@ -3235,12 +3240,7 @@
    "date": "2026-12-24",
    "material_title": "Natural Snacks: Your Daily Defense Against Cancer",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-24",
-   "material_title": "Brits Use Social Media Posts and Memes to Feel Better",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-28T03:00:44.395Z"
+ "exported_at": "2026-12-28T05:07:01.218Z"
 }
