@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-29",
- "total_min": 151757,
- "count": 6134,
+ "total_min": 151783,
+ "count": 6135,
  "minutes_by_date": {
-  "2026-12-29": 50,
+  "2026-12-29": 76,
   "2026-12-28": 128,
   "2026-12-27": 128,
   "2026-12-26": 128,
@@ -2513,8 +2513,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 60,
-   "nc": 72,
-   "min": 3304
+   "nc": 73,
+   "min": 3330
   },
   "2026-11": {
    "dmm": 63,
@@ -3144,6 +3144,11 @@
  "recent": [
   {
    "date": "2026-12-29",
+   "material_title": "17856:日本は学校における情報技術の授業時間を増やす計画",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-29",
    "material_title": "Employees Think 9-to-5 Workday Will Soon Be Obsolete",
    "duration_min": 25
   },
@@ -3236,12 +3241,7 @@
    "date": "2026-12-25",
    "material_title": "Natural Snacks: Your Daily Defense Against Cancer",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-25",
-   "material_title": "Natural Snacks: Your Daily Defense Against Cancer",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-29T03:00:45.438Z"
+ "exported_at": "2026-12-29T03:48:11.060Z"
 }
