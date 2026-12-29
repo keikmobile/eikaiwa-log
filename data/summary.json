@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-29",
- "total_min": 151783,
- "count": 6135,
+ "total_min": 151809,
+ "count": 6136,
  "minutes_by_date": {
-  "2026-12-29": 76,
+  "2026-12-29": 102,
   "2026-12-28": 128,
   "2026-12-27": 128,
   "2026-12-26": 128,
@@ -2513,8 +2513,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 60,
-   "nc": 73,
-   "min": 3330
+   "nc": 74,
+   "min": 3356
   },
   "2026-11": {
    "dmm": 63,
@@ -3144,6 +3144,11 @@
  "recent": [
   {
    "date": "2026-12-29",
+   "material_title": "4882:断食がもたらす脳への効果",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-29",
    "material_title": "Japan Plans to Give More Class Time to Information Technology in Schools",
    "duration_min": 26
   },
@@ -3236,12 +3241,7 @@
    "date": "2026-12-25",
    "material_title": "Why Japan Needs More Than Silent Guesswork",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-25",
-   "material_title": "Natural Snacks: Your Daily Defense Against Cancer",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-29T09:00:51.721Z"
+ "exported_at": "2026-12-29T12:05:40.960Z"
 }
