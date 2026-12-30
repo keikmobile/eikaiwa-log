@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-30",
- "total_min": 151885,
- "count": 6139,
+ "total_min": 151911,
+ "count": 6140,
  "minutes_by_date": {
-  "2026-12-30": 76,
+  "2026-12-30": 102,
   "2026-12-29": 102,
   "2026-12-28": 128,
   "2026-12-27": 128,
@@ -2514,8 +2514,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 62,
-   "nc": 75,
-   "min": 3432
+   "nc": 76,
+   "min": 3458
   },
   "2026-11": {
    "dmm": 63,
@@ -3145,6 +3145,11 @@
  "recent": [
   {
    "date": "2026-12-30",
+   "material_title": "8488:言語能力が学習と記憶に与える影響とは？",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-30",
    "material_title": "How the Brain's Language Capacity Shapes Learning and Memory?",
    "duration_min": 26
   },
@@ -3237,12 +3242,7 @@
    "date": "2026-12-26",
    "material_title": "Skill, Age and the Science of Multitasking",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-26",
-   "material_title": "Why Japan Needs More Than Silent Guesswork",
-   "duration_min": 26
   }
  ],
- "exported_at": "2026-12-30T06:00:52.259Z"
+ "exported_at": "2026-12-30T06:53:38.012Z"
 }
