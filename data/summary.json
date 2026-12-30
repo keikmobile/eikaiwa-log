@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-30",
- "total_min": 151859,
- "count": 6138,
+ "total_min": 151885,
+ "count": 6139,
  "minutes_by_date": {
-  "2026-12-30": 50,
+  "2026-12-30": 76,
   "2026-12-29": 102,
   "2026-12-28": 128,
   "2026-12-27": 128,
@@ -2514,8 +2514,8 @@
  "by_month": {
   "2026-12": {
    "dmm": 62,
-   "nc": 74,
-   "min": 3406
+   "nc": 75,
+   "min": 3432
   },
   "2026-11": {
    "dmm": 63,
@@ -3145,6 +3145,11 @@
  "recent": [
   {
    "date": "2026-12-30",
+   "material_title": "8488:言語能力が学習と記憶に与える影響とは？",
+   "duration_min": 26
+  },
+  {
+   "date": "2026-12-30",
    "material_title": "The Science of First Impressions: What Matters Most?",
    "duration_min": 25
   },
@@ -3237,12 +3242,7 @@
    "date": "2026-12-26",
    "material_title": "Why Japan Needs More Than Silent Guesswork",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-26",
-   "material_title": "Employees Think 9-to-5 Workday Will Soon Be Obsolete",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-30T03:00:45.021Z"
+ "exported_at": "2026-12-30T04:19:03.310Z"
 }

@@ -1,7 +1,7 @@
 {
  "year": "2026",
  "all": {
-  "total": 6138,
+  "total": 6139,
   "countries": 116,
   "top": [
    {
@@ -30,7 +30,7 @@
    },
    {
     "name": "Jamaica",
-    "count": 47
+    "count": 48
    },
    {
     "name": "Zimbabwe",
@@ -48,7 +48,7 @@
   "other": 881
  },
  "this_year": {
-  "total": 1301,
+  "total": 1302,
   "countries": 84,
   "top": [
    {
@@ -92,6 +92,6 @@
     "count": 13
    }
   ],
-  "other": 243
+  "other": 244
  }
 }
