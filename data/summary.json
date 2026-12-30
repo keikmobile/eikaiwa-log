@@ -1,8 +1,9 @@
 {
  "as_of": "2026-12-31",
- "total_min": 151963,
- "count": 6142,
+ "total_min": 151988,
+ "count": 6143,
  "minutes_by_date": {
+  "2026-12-31": 25,
   "2026-12-30": 154,
   "2026-12-29": 102,
   "2026-12-28": 128,
@@ -2513,9 +2514,9 @@
  },
  "by_month": {
   "2026-12": {
-   "dmm": 62,
+   "dmm": 63,
    "nc": 78,
-   "min": 3510
+   "min": 3535
   },
   "2026-11": {
    "dmm": 63,
@@ -3144,6 +3145,11 @@
  },
  "recent": [
   {
+   "date": "2026-12-31",
+   "material_title": "AI Users Worry They'll Stop Thinking for Themselves",
+   "duration_min": 25
+  },
+  {
    "date": "2026-12-30",
    "material_title": "Can We Reclaim the Joy of Reading in a Busy World?",
    "duration_min": 26
@@ -3237,12 +3243,7 @@
    "date": "2026-12-27",
    "material_title": "Japan Considers Introducing Social Media Age Checks",
    "duration_min": 25
-  },
-  {
-   "date": "2026-12-27",
-   "material_title": "Employees Think 9-to-5 Workday Will Soon Be Obsolete",
-   "duration_min": 25
   }
  ],
- "exported_at": "2026-12-30T18:01:01.996Z"
+ "exported_at": "2026-12-30T22:56:48.656Z"
 }
