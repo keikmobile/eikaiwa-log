@@ -1,87 +1,93 @@
 {
- "today": "2026-12-31",
+ "today": "2027-01-01",
  "items": [
   {
    "label": "1ヶ月前",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "source": "dmm",
-   "title": "Social Media Is Making Parenting Harder — Survey"
+   "title": "Post-Party Gossip More Fun than the Party, Americans Say"
   },
   {
    "label": "1ヶ月前",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "source": "dmm",
-   "title": "Too Much Sleep Linked with Risk of Early Death"
+   "title": "Regular — Not Intense — Exercise Protects Mental Health"
   },
   {
    "label": "1ヶ月前",
-   "date": "2026-12-01",
-   "source": "dmm",
-   "title": "Crows Can Make Decisions Twice as Fast as Humans"
-  },
-  {
-   "label": "1ヶ月前",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "source": "nativecamp",
-   "title": "Exercise Helps Your Brain Stay Healthy"
+   "title": "Exercise Motivation Comes From the Stomach"
   },
   {
    "label": "1ヶ月前",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "source": "nativecamp",
-   "title": "Exercise Helps Your Brain Stay Healthy"
+   "title": "Exercise Motivation Comes From the Stomach"
+  },
+  {
+   "label": "1ヶ月前",
+   "date": "2026-12-02",
+   "source": "nativecamp",
+   "title": "How Should Families Guide Children Who Use AI?"
+  },
+  {
+   "label": "1ヶ月前",
+   "date": "2026-12-02",
+   "source": "nativecamp",
+   "title": "Exercise Motivation Comes From the Stomach"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "source": "dmm",
-   "title": "The Bad Habits Americans Want to Break in 2027"
+   "title": "AI Users Worry They'll Stop Thinking for Themselves"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "source": "dmm",
-   "title": "Brits Use Social Media Posts and Memes to Feel Better"
+   "title": "Japan Considers Introducing Social Media Age Checks"
   },
   {
    "label": "1週間前",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "source": "nativecamp",
    "title": "Natural Snacks: Your Daily Defense Against Cancer"
   },
   {
-   "label": "1日前",
-   "date": "2026-12-30",
-   "source": "dmm",
-   "title": "Workers Want Balance More than Money, Says Survey"
-  },
-  {
-   "label": "1日前",
-   "date": "2026-12-30",
-   "source": "dmm",
-   "title": "The Science of First Impressions: What Matters Most?"
-  },
-  {
-   "label": "1日前",
-   "date": "2026-12-30",
+   "label": "1週間前",
+   "date": "2026-12-25",
    "source": "nativecamp",
-   "title": "How the Brain's Language Capacity Shapes Learning and Memory?"
+   "title": "Natural Snacks: Your Daily Defense Against Cancer"
   },
   {
-   "label": "1日前",
-   "date": "2026-12-30",
+   "label": "1週間前",
+   "date": "2026-12-25",
    "source": "nativecamp",
-   "title": "How the Brain's Language Capacity Shapes Learning and Memory?"
+   "title": "Why Japan Needs More Than Silent Guesswork"
   },
   {
    "label": "1日前",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
+   "source": "dmm",
+   "title": "AI Users Worry They'll Stop Thinking for Themselves"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-31",
+   "source": "dmm",
+   "title": "Employees Think 9-to-5 Workday Will Soon Be Obsolete"
+  },
+  {
+   "label": "1日前",
+   "date": "2026-12-31",
    "source": "nativecamp",
    "title": "Can We Reclaim the Joy of Reading in a Busy World?"
   },
   {
    "label": "1日前",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "source": "nativecamp",
    "title": "Can We Reclaim the Joy of Reading in a Busy World?"
   }
