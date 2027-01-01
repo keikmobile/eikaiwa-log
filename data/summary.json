@@ -1,8 +1,9 @@
 {
  "as_of": "2027-01-02",
- "total_min": 152141,
- "count": 6149,
+ "total_min": 152166,
+ "count": 6150,
  "minutes_by_date": {
+  "2027-01-02": 25,
   "2027-01-01": 76,
   "2026-12-31": 102,
   "2026-12-30": 154,
@@ -2515,9 +2516,9 @@
  },
  "by_month": {
   "2027-01": {
-   "dmm": 2,
+   "dmm": 3,
    "nc": 1,
-   "min": 76
+   "min": 101
   },
   "2026-12": {
    "dmm": 64,
@@ -3151,6 +3152,11 @@
  },
  "recent": [
   {
+   "date": "2027-01-02",
+   "material_title": "New Year, New Goals: Does Age Make a Difference?",
+   "duration_min": 25
+  },
+  {
    "date": "2027-01-01",
    "material_title": "Why Some People Can't Stop Working",
    "duration_min": 25
@@ -3244,12 +3250,7 @@
    "date": "2026-12-28",
    "material_title": "Could Gut Bacteria Raise Your Cancer Risk?",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-28",
-   "material_title": "Study Says Smartphone Reminders Could Improve Memory, Not Harm It",
-   "duration_min": 26
   }
  ],
- "exported_at": "2027-01-01T18:00:31.739Z"
+ "exported_at": "2027-01-01T23:26:36.113Z"
 }

@@ -1,12 +1,12 @@
 {
  "year": "2027",
  "all": {
-  "total": 6149,
+  "total": 6150,
   "countries": 116,
   "top": [
    {
     "name": "Philippines",
-    "count": 4469
+    "count": 4470
    },
    {
     "name": "Serbia",
@@ -48,12 +48,12 @@
   "other": 884
  },
  "this_year": {
-  "total": 3,
+  "total": 4,
   "countries": 2,
   "top": [
    {
     "name": "Philippines",
-    "count": 2
+    "count": 3
    },
    {
     "name": "South Africa",
