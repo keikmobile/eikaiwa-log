@@ -1,7 +1,7 @@
 {
  "year": "2027",
  "all": {
-  "total": 6147,
+  "total": 6148,
   "countries": 116,
   "top": [
    {
@@ -38,7 +38,7 @@
    },
    {
     "name": "South Africa",
-    "count": 45
+    "count": 46
    },
    {
     "name": "Venezuela",
@@ -48,11 +48,15 @@
   "other": 884
  },
  "this_year": {
-  "total": 1,
-  "countries": 1,
+  "total": 2,
+  "countries": 2,
   "top": [
    {
     "name": "Philippines",
+    "count": 1
+   },
+   {
+    "name": "South Africa",
     "count": 1
    }
   ],
