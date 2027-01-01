@@ -1,9 +1,9 @@
 {
  "as_of": "2027-01-01",
- "total_min": 152116,
- "count": 6148,
+ "total_min": 152141,
+ "count": 6149,
  "minutes_by_date": {
-  "2027-01-01": 51,
+  "2027-01-01": 76,
   "2026-12-31": 102,
   "2026-12-30": 154,
   "2026-12-29": 102,
@@ -2515,9 +2515,9 @@
  },
  "by_month": {
   "2027-01": {
-   "dmm": 1,
+   "dmm": 2,
    "nc": 1,
-   "min": 51
+   "min": 76
   },
   "2026-12": {
    "dmm": 64,
@@ -3152,7 +3152,12 @@
  "recent": [
   {
    "date": "2027-01-01",
-   "material_title": "8291:読書習慣の低下：それが私たちの脳に与える影響",
+   "material_title": "Why Some People Can't Stop Working",
+   "duration_min": 25
+  },
+  {
+   "date": "2027-01-01",
+   "material_title": "Decline in Reading Habits: How It Impacts Our Brain",
    "duration_min": 26
   },
   {
@@ -3244,12 +3249,7 @@
    "date": "2026-12-28",
    "material_title": "Study Says Smartphone Reminders Could Improve Memory, Not Harm It",
    "duration_min": 26
-  },
-  {
-   "date": "2026-12-28",
-   "material_title": "AI Users Worry They'll Stop Thinking for Themselves",
-   "duration_min": 25
   }
  ],
- "exported_at": "2027-01-01T04:33:53.244Z"
+ "exported_at": "2027-01-01T05:56:28.465Z"
 }
