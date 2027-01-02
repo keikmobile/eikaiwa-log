@@ -1,7 +1,7 @@
 {
  "year": "2027",
  "all": {
-  "total": 6151,
+  "total": 6152,
   "countries": 116,
   "top": [
    {
@@ -22,7 +22,7 @@
    },
    {
     "name": "Pakistan",
-    "count": 96
+    "count": 97
    },
    {
     "name": "India",
@@ -48,8 +48,8 @@
   "other": 885
  },
  "this_year": {
-  "total": 5,
-  "countries": 3,
+  "total": 6,
+  "countries": 4,
   "top": [
    {
     "name": "Philippines",
@@ -57,6 +57,10 @@
    },
    {
     "name": "Nepal",
+    "count": 1
+   },
+   {
+    "name": "Pakistan",
     "count": 1
    },
    {
